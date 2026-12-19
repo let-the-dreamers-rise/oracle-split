@@ -27,8 +27,14 @@ code and the tests, this circle gets faster.
   See `findings/golden_vs_doc.py`.
 - Our own oracle mistakes (false positives) are counted and listed in `findings/`.
 
-The HydroErr and pingouin oracles were written by an AI model (Claude) from the spec packs. A
-person confirmed every finding against the source.
+- **Pilot (19 Dec 2026):** AI agents asked to "add tests" with the code visible pinned the wrong
+  value for 1, 10 and 13 of the 15 affected functions (frontier, mid-tier and small model). The
+  same task from the docs only pinned 0 and flagged all 15, on both models tried. One run each.
+  Details and limits are in `findings/pilot-2026-12-19/`.
+
+The HydroErr and pingouin oracles were written by an AI model (Claude) from the spec packs.
+Triage was AI-assisted. Every reported finding has a runnable reproduction
+(`findings/repro_hydroerr.py`) that prints the documented value next to the library's value.
 
 ## Use
 

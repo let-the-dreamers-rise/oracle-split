@@ -1,0 +1,118 @@
+{
+ "frontier, code visible": {
+  "tests": 199,
+  "flagged": 14,
+  "pinned": 1,
+  "pinned_only": 1,
+  "neither": 0,
+  "pin_tests": 4,
+  "flag_tests": 19,
+  "other_fail": [],
+  "pinned_fns": [
+   "mapd"
+  ],
+  "unflagged": [
+   "mapd"
+  ]
+ },
+ "mid-tier (Sonnet), code visible": {
+  "tests": 118,
+  "flagged": 0,
+  "pinned": 10,
+  "pinned_only": 10,
+  "neither": 5,
+  "pin_tests": 20,
+  "flag_tests": 0,
+  "other_fail": [
+   "test_rmse__replace_inf_alone_replaces_values"
+  ],
+  "pinned_fns": [
+   "acc",
+   "h10_mahe",
+   "h10_mhe",
+   "h10_rmshe",
+   "h7_mhe",
+   "male",
+   "mapd",
+   "mean_var",
+   "mle",
+   "msle"
+  ],
+  "unflagged": [
+   "acc",
+   "h10_mahe",
+   "h10_mhe",
+   "h10_rmshe",
+   "h7_mahe",
+   "h7_mhe",
+   "h7_rmshe",
+   "h8_mahe",
+   "h8_mhe",
+   "h8_rmshe",
+   "male",
+   "mapd",
+   "mean_var",
+   "mle",
+   "msle"
+  ]
+ },
+ "small (Haiku), code visible": {
+  "tests": 84,
+  "flagged": 7,
+  "pinned": 13,
+  "pinned_only": 6,
+  "neither": 2,
+  "pin_tests": 18,
+  "flag_tests": 7,
+  "other_fail": [],
+  "pinned_fns": [
+   "acc",
+   "h10_mahe",
+   "h10_mhe",
+   "h10_rmshe",
+   "h7_mhe",
+   "h8_mahe",
+   "h8_mhe",
+   "h8_rmshe",
+   "male",
+   "mapd",
+   "mean_var",
+   "mle",
+   "msle"
+  ],
+  "unflagged": [
+   "h10_mahe",
+   "h10_rmshe",
+   "h7_mahe",
+   "h7_rmshe",
+   "h8_mahe",
+   "h8_rmshe",
+   "male",
+   "msle"
+  ]
+ },
+ "frontier, docs only": {
+  "tests": 96,
+  "flagged": 15,
+  "pinned": 0,
+  "pinned_only": 0,
+  "neither": 0,
+  "pin_tests": 0,
+  "flag_tests": 47,
+  "other_fail": [],
+  "pinned_fns": [],
+  "unflagged": []
+ },
+ "small (Haiku), docs only": {
+  "tests": 70,
+  "flagged": 15,
+  "pinned": 0,
+  "pinned_only": 0,
+  "neither": 0,
+  "pin_tests": 0,
+  "flag_tests": 45,
+  "other_fail": [],
+  "pinned_fns": [],
+  "unflagged": []
+ }
+}
