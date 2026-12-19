@@ -1,0 +1,281 @@
+[
+ {
+  "name": "compute_effsize::cohen_d_formula",
+  "target": "pingouin:compute_effsize",
+  "kind": "differential",
+  "source": "docstring Notes: Cohen d with pooled SD (n-1 weights)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.6
+ },
+ {
+  "name": "compute_effsize::cohen_davg_formula",
+  "target": "pingouin:compute_effsize",
+  "kind": "differential",
+  "source": "docstring Notes: paired d_avg = mean diff / sqrt((s1^2+s2^2)/2)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.36
+ },
+ {
+  "name": "compute_effsize::cohen_dz_is_t_over_sqrt_n",
+  "target": "pingouin:compute_effsize",
+  "kind": "differential",
+  "source": "docstring Notes: d_z = t/sqrt(n), t from scipy.stats.ttest_rel",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.44
+ },
+ {
+  "name": "compute_effsize::cohen_d_symmetry_and_units",
+  "target": "pingouin:compute_effsize",
+  "kind": "metamorphic",
+  "source": "definition: swapping groups negates d; location/scale change of both groups leaves d unchanged",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.45
+ },
+ {
+  "name": "compute_effsize::cles_by_counting",
+  "target": "pingouin:compute_effsize",
+  "kind": "differential",
+  "source": "docstring: CLES = P(X>Y) + 0.5 P(X=Y) (Vargha & Delaney 2000), counted over all pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "compute_effsize::hedges_shrinks_d",
+  "target": "pingouin:compute_effsize",
+  "kind": "identity",
+  "source": "docstring: Hedges g is the small-sample corrected Cohen d, |g| < |d|, same sign",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.27
+ },
+ {
+  "name": "compute_effsize::one_sample_d",
+  "target": "pingouin:compute_effsize",
+  "kind": "differential",
+  "source": "docstring: one-sample d = (mean(x)-mu)/sd(x)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "convert_effsize::convert_from_d",
+  "target": "pingouin:convert_effsize",
+  "kind": "differential",
+  "source": "convert_effsize docstring formulas (Cohen 1988; Borenstein 2009; Ruscio 2008)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.06
+ },
+ {
+  "name": "convert_effsize::convert_r_to_d",
+  "target": "pingouin:convert_effsize",
+  "kind": "differential",
+  "source": "convert_effsize docstring: r_pb -> d = 2r/sqrt(1-r^2) (Rosenthal 1994)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.02
+ },
+ {
+  "name": "convert_effsize::convert_d_to_r",
+  "target": "pingouin:convert_effsize",
+  "kind": "differential",
+  "source": "convert_effsize docstring: d -> r_pb with nx, ny (McGrath & Meyer 2006)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.06
+ },
+ {
+  "name": "ttest::ttest_vs_scipy",
+  "target": "pingouin:ttest",
+  "kind": "differential",
+  "source": "scipy.stats.ttest_ind / ttest_rel / ttest_1samp; docstring: 'auto' = Welch when sizes differ",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.94
+ },
+ {
+  "name": "ttest::ttest_paired_vs_scipy",
+  "target": "pingouin:ttest",
+  "kind": "differential",
+  "source": "scipy.stats.ttest_rel; docstring CI95 = CI of the mean difference",
+  "status": "fail",
+  "detail": "np.float64(-1.55) != np.float64(-1.545611576320927) (rtol=1e-06) CI95",
+  "seconds": 1.98
+ },
+ {
+  "name": "ttest::ttest_bf_matches_integral",
+  "target": "pingouin:ttest",
+  "kind": "differential",
+  "source": "docstring BF10 = JZS Bayes factor; integral re-derived with scipy.integrate.quad (Rouder et al. 2009)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.83
+ },
+ {
+  "name": "mwu::mwu_vs_scipy",
+  "target": "pingouin:mwu",
+  "kind": "differential",
+  "source": "scipy.stats.mannwhitneyu; docstring: CLES = U1/(nx*ny), RBC = 2*CLES-1 (favourable minus unfavourable)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.7
+ },
+ {
+  "name": "wilcoxon::wilcoxon_vs_scipy",
+  "target": "pingouin:wilcoxon",
+  "kind": "differential",
+  "source": "scipy.stats.wilcoxon with correction=True (docstring: pingouin always applies continuity correction)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.98
+ },
+ {
+  "name": "power_ttest::power_vs_statsmodels",
+  "target": "pingouin:power_ttest",
+  "kind": "differential",
+  "source": "statsmodels TTestIndPower / TTestPower (independent implementation of pwr.t.test)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.38
+ },
+ {
+  "name": "power_ttest::power_round_trip",
+  "target": "pingouin:power_ttest",
+  "kind": "identity",
+  "source": "docstring: exactly one of d, n, power, alpha is solved from the others (round trip)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "corr::corr_vs_scipy",
+  "target": "pingouin:corr",
+  "kind": "differential",
+  "source": "scipy.stats.pearsonr / spearmanr / kendalltau",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.91
+ },
+ {
+  "name": "partial_corr::partial_corr_residuals",
+  "target": "pingouin:partial_corr",
+  "kind": "differential",
+  "source": "definition: correlation of OLS residuals of x and y on covar (numpy lstsq)",
+  "status": "fail",
+  "detail": "np.float64(-0.9999999999999998) != np.float64(0.9999999999999999) (rtol=1e-07) ",
+  "seconds": 3.13
+ },
+ {
+  "name": "distance_corr::dcor_definition",
+  "target": "pingouin:distance_corr",
+  "kind": "differential",
+  "source": "docstring definition: double-centred distance matrices (Szekely 2007), re-derived",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.72
+ },
+ {
+  "name": "distance_corr::dcor_bounds",
+  "target": "pingouin:distance_corr",
+  "kind": "bound",
+  "source": "docstring: 0 <= dCor <= 1; dCor(x, a*x+b) = 1",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "mad::mad_vs_scipy",
+  "target": "pingouin:mad",
+  "kind": "differential",
+  "source": "docstring: thin wrapper of scipy.stats.median_abs_deviation, normal-consistent scale",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "harrelldavis::hd_vs_scipy",
+  "target": "pingouin:harrelldavis",
+  "kind": "differential",
+  "source": "scipy.stats.mstats.hdquantiles (independent Harrell-Davis 1982 implementation)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "harrelldavis::hd_affine",
+  "target": "pingouin:harrelldavis",
+  "kind": "metamorphic",
+  "source": "quantile estimator is affine-equivariant and order-invariant (Harrell & Davis 1982)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "cronbach_alpha::cronbach_formula",
+  "target": "pingouin:cronbach_alpha",
+  "kind": "differential",
+  "source": "docstring: alpha = k/(k-1) (1 - sum item var / var total); equals k*cbar/(vbar+(k-1)cbar)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.75
+ },
+ {
+  "name": "circ_mean::circ_mean_vs_scipy",
+  "target": "pingouin:circ_mean",
+  "kind": "differential",
+  "source": "scipy.stats.circmean (independent) and docstring angle(sum exp(i a))",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "circ_mean::circ_mean_rotation",
+  "target": "pingouin:circ_mean",
+  "kind": "metamorphic",
+  "source": "rotation equivariance of the mean direction (Berens 2009)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "circ_r::circ_r_formula",
+  "target": "pingouin:circ_r",
+  "kind": "differential",
+  "source": "docstring: r = |mean exp(i a)|; invariant to rotation; 0<=r<=1",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "circ_rayleigh::rayleigh_formula",
+  "target": "pingouin:circ_rayleigh",
+  "kind": "differential",
+  "source": "Rayleigh test, Zar (1999) eq. 27.2-27.4 / CircStat circ_rtest: Z = n R^2, p = exp(sqrt(1+4n+4(n^2-R_n^2)) - (1+2n))",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "circ_corrcc::corrcc_rotation",
+  "target": "pingouin:circ_corrcc",
+  "kind": "metamorphic",
+  "source": "circular-circular correlation (Jammalamadaka & SenGupta 2001) is invariant to rotating x or y",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.4
+ },
+ {
+  "name": "circ_corrcc::corrcc_formula",
+  "target": "pingouin:circ_corrcc",
+  "kind": "differential",
+  "source": "Jammalamadaka & SenGupta 2001 eq. 8.2.2: r = sum sin(x-xbar)sin(y-ybar)/sqrt(sum sin^2 * sum sin^2)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.44
+ }
+]

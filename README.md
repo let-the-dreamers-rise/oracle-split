@@ -1,0 +1,42 @@
+# oracle-split
+
+**Tests that do not come from the code they check.**
+
+Golden-value tests (run the function, copy the output, assert it) detect change, but if the
+formula was wrong to begin with, they certify the error. When an AI assistant writes both the
+code and the tests, this circle gets faster.
+
+`oracle-split` separates the two jobs:
+
+1. **Spec pack**: `oracle-split spec pkg.mod:func` gives the signature, docstring, documented
+   formulas and ranges. It leaves out the function body and marks doctest outputs UNTRUSTED.
+2. **Oracles with provenance**: checks are written from the spec pack only. Every `@oracle`
+   must name a source outside the code: a documented formula, a range, a reference library or
+   a mathematical identity. A check whose source is "code" is rejected.
+3. **Deterministic inputs**: Hypothesis, with a fixed seed.
+4. **Triage and compare**: `oracle-split run` reports pass and fail. `oracle-split mutate`
+   compares the project's own tests with the oracles on the same mutants.
+
+## First results (14 Dec 2026, HydroErr 2.1.0 @ 5a63b43)
+
+- 552 spec-blind oracles: 514 pass, 38 fail. Triage found 7 groups of doc/code disagreements.
+  They were reported upstream as
+  [BYU-Hydroinformatics/HydroErr#23](https://github.com/BYU-Hydroinformatics/HydroErr/issues/23).
+- **15 of the 64 checkable golden-value tests (23%) assert a value that contradicts the
+  metric's own documented formula.** For `mle` and `mean_var` the sign flips.
+  See `findings/golden_vs_doc.py`.
+- Our own oracle mistakes (false positives) are counted and listed in `findings/`.
+
+The HydroErr and pingouin oracles were written by an AI model (Claude) from the spec packs. A
+person confirmed every finding against the source.
+
+## Use
+
+```bash
+pip install -e .
+oracle-split spec HydroErr.HydroErr:mapd
+oracle-split run examples/hydroerr --md report.md
+oracle-split mutate --target HydroErr.HydroErr:nse --oracles examples/hydroerr --tests path/to/tests
+```
+
+Licence: Apache-2.0.

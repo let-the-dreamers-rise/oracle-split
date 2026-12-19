@@ -1,0 +1,18 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "oracle-split"
+version = "0.1.0"
+description = "Independent, provenance-tagged test oracles for AI-assisted research software"
+readme = "README.md"
+license = "Apache-2.0"
+requires-python = ">=3.10"
+dependencies = ["numpy", "hypothesis>=6", "pytest>=7"]
+
+[project.scripts]
+oracle-split = "oracle_split.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]

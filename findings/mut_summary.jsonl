@@ -1,0 +1,6 @@
+{"target": "HydroErr.HydroErr:acc", "mutants": 13, "killed_by_tests": 9, "killed_by_oracles": 5, "survive_tests": 4, "of_those_killed_by_oracles": 0}
+{"target": "HydroErr.HydroErr:mapd", "mutants": 6, "killed_by_tests": 5, "killed_by_oracles": 2, "survive_tests": 1, "of_those_killed_by_oracles": 0}
+{"target": "HydroErr.HydroErr:male", "mutants": 3, "killed_by_tests": 3, "killed_by_oracles": 2, "survive_tests": 0, "of_those_killed_by_oracles": 0}
+{"target": "HydroErr.HydroErr:h7_mhe", "mutants": 8, "killed_by_tests": 8, "killed_by_oracles": 2, "survive_tests": 0, "of_those_killed_by_oracles": 0}
+{"target": "HydroErr.HydroErr:mean_var", "mutants": 2, "killed_by_tests": 2, "killed_by_oracles": 1, "survive_tests": 0, "of_those_killed_by_oracles": 0}
+{"target": "HydroErr.HydroErr:sc", "mutants": 10, "killed_by_tests": 6, "killed_by_oracles": 5, "survive_tests": 4, "of_those_killed_by_oracles": 0}

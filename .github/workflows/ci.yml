@@ -1,0 +1,14 @@
+name: ci
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.12"}
+      - run: pip install -e . scipy "HydroErr==2.1.0" pytest-xdist
+      - run: pytest -q tests
+      - run: curl -sSfL -o /tmp/test_hydroerr.py https://raw.githubusercontent.com/BYU-Hydroinformatics/HydroErr/5a63b43d03057349e3d68e58a32a4b76d2a5c2c1/tests/test_hydroerr.py
+      - run: python findings/golden_vs_doc.py /tmp/test_hydroerr.py

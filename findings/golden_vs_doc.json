@@ -1,0 +1,527 @@
+[
+ {
+  "test": "test_me",
+  "func": "me",
+  "golden": 0.03333333333333336,
+  "documented": 0.03333333333333336,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_mae",
+  "func": "mae",
+  "golden": 0.5666666666666665,
+  "documented": 0.5666666666666665,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_mse",
+  "func": "mse",
+  "golden": 0.4333333333333333,
+  "documented": 0.4333333333333333,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_mle",
+  "func": "mle",
+  "golden": 0.002961767058151136,
+  "documented": -0.001585005592574553,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_male",
+  "func": "male",
+  "golden": 0.09041652188064823,
+  "documented": 0.11285471199315099,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_msle",
+  "func": "msle",
+  "golden": 0.010426437593600514,
+  "documented": 0.0170962017807561,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_mde",
+  "func": "mde",
+  "golden": 0.10000000000000009,
+  "documented": 0.10000000000000009,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_mdae",
+  "func": "mdae",
+  "golden": 0.5,
+  "documented": 0.5,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_mdse",
+  "func": "mdse",
+  "golden": 0.25,
+  "documented": 0.25,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_ed",
+  "func": "ed",
+  "golden": 1.6124515496597098,
+  "documented": 1.6124515496597098,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_ned",
+  "func": "ned",
+  "golden": 0.28491828688422466,
+  "documented": 0.28491828688422466,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_rmse",
+  "func": "rmse",
+  "golden": 0.6582805886043833,
+  "documented": 0.6582805886043833,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_rmsle",
+  "func": "rmsle",
+  "golden": 0.10210992896677833,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_nrmse_range",
+  "func": "nrmse_range",
+  "golden": 0.08777074514725111,
+  "documented": 0.08777074514725111,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_nrmse_mean",
+  "func": "nrmse_mean",
+  "golden": 0.11616716269489116,
+  "documented": 0.11616716269489116,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_nrmse_iqr",
+  "func": "nrmse_iqr",
+  "golden": 0.27145591282654985,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_irmse",
+  "func": "irmse",
+  "golden": 0.14438269394140332,
+  "documented": 0.14438269394140332,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_mase",
+  "func": "mase",
+  "golden": 0.1656920077972709,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_r_squared",
+  "func": "r_squared",
+  "golden": 0.9246652089263256,
+  "documented": 0.9246652089263256,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_pearson_r",
+  "func": "pearson_r",
+  "golden": 0.9615951377405804,
+  "documented": 0.9615951377405804,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_spearman_r",
+  "func": "spearman_r",
+  "golden": 0.942857142857143,
+  "documented": 0.942857142857143,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_acc",
+  "func": "acc",
+  "golden": 0.8013292814504837,
+  "documented": 0.9615951377405804,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_mape",
+  "func": "mape",
+  "golden": 11.170038937560838,
+  "documented": 11.170038937560838,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_mapd",
+  "func": "mapd",
+  "golden": 0.09999999999999998,
+  "documented": 9.999999999999998,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_maape",
+  "func": "maape",
+  "golden": 0.11083600320216158,
+  "documented": 0.11083600320216158,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_smape1",
+  "func": "smape1",
+  "golden": 5.630408980871249,
+  "documented": 5.630408980871249,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_smape2",
+  "func": "smape2",
+  "golden": 11.260817961742498,
+  "documented": 11.260817961742498,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_d",
+  "func": "d",
+  "golden": 0.9789712067292139,
+  "documented": 0.9789712067292139,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_d1",
+  "func": "d1",
+  "golden": 0.8508771929824561,
+  "documented": 0.8508771929824561,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_dmod",
+  "func": "dmod",
+  "golden": 0.8508771929824561,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_drel",
+  "func": "drel",
+  "golden": 0.9746276298212023,
+  "documented": 0.9746276298212023,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_dr",
+  "func": "dr",
+  "golden": -0.13041791707510286,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_watt_m",
+  "func": "watt_m",
+  "golden": 0.832713182570339,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_mb_r",
+  "func": "mb_r",
+  "golden": 0.7843551797040169,
+  "documented": 0.7843551797040169,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_nse",
+  "func": "nse",
+  "golden": 0.923333988598388,
+  "documented": 0.923333988598388,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_nse_mod",
+  "func": "nse_mod",
+  "golden": 0.706896551724138,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_nse_rel",
+  "func": "nse_rel",
+  "golden": 0.9074983335293921,
+  "documented": 0.9074983335293921,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_kge_2009",
+  "func": "kge_2009",
+  "golden": 0.9181073779138655,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_kge_2012",
+  "func": "kge_2012",
+  "golden": 0.9132923608280753,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_lm_index",
+  "func": "lm_index",
+  "golden": 0.706896551724138,
+  "documented": 0.706896551724138,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_d1_p",
+  "func": "d1_p",
+  "golden": 0.8508771929824561,
+  "documented": 0.8508771929824561,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_ve",
+  "func": "ve",
+  "golden": 0.9,
+  "documented": 0.9,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_sa",
+  "func": "sa",
+  "golden": 0.10732665576112205,
+  "documented": 0.10732665576112413,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_sc",
+  "func": "sc",
+  "golden": 0.27804040550591774,
+  "documented": 0.27804040550591774,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_sid",
+  "func": "sid",
+  "golden": 0.03429918932223696,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_sga",
+  "func": "sga",
+  "golden": 0.2645366651790464,
+  "documented": 0.2645366651790464,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h1_mhe",
+  "func": "h1_mhe",
+  "golden": 0.006798428591294671,
+  "documented": 0.006798428591294671,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h1_mahe",
+  "func": "h1_mahe",
+  "golden": 0.11170038937560837,
+  "documented": 0.11170038937560837,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h1_rmshe",
+  "func": "h1_rmshe",
+  "golden": 0.1276017779995636,
+  "documented": 0.1276017779995636,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h2_mhe",
+  "func": "h2_mhe",
+  "golden": -0.010344705046197581,
+  "documented": -0.010344705046197581,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h2_mahe",
+  "func": "h2_mahe",
+  "golden": 0.11500078970228221,
+  "documented": 0.11500078970228221,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h2_rmshe",
+  "func": "h2_rmshe",
+  "golden": 0.13627318643885672,
+  "documented": 0.13627318643885672,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h3_mhe",
+  "func": "h3_mhe",
+  "golden": -0.001491885359832964,
+  "documented": -0.001491885359832964,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h3_mahe",
+  "func": "h3_mahe",
+  "golden": 0.11260817961742497,
+  "documented": 0.11260817961742497,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h3_rmshe",
+  "func": "h3_rmshe",
+  "golden": 0.13039562916009131,
+  "documented": 0.13039562916009131,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h4_mhe",
+  "func": "h4_mhe",
+  "golden": -0.0016319199045327479,
+  "documented": -0.0016319199045327479,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h4_mahe",
+  "func": "h4_mahe",
+  "golden": 0.11297850488299188,
+  "documented": 0.11297850488299188,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h4_rmshe",
+  "func": "h4_rmshe",
+  "golden": 0.1309317900186668,
+  "documented": 0.1309317900186668,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h5_mhe",
+  "func": "h5_mhe",
+  "golden": -0.0017731382274514507,
+  "documented": -0.0017731382274514507,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h5_mahe",
+  "func": "h5_mahe",
+  "golden": 0.11335058953894532,
+  "documented": 0.11335058953894532,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h5_rmshe",
+  "func": "h5_rmshe",
+  "golden": 0.13147134893754783,
+  "documented": 0.13147134893754783,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h6_mhe",
+  "func": "h6_mhe",
+  "golden": -0.001491885359832948,
+  "documented": -0.001491885359832964,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h6_mahe",
+  "func": "h6_mahe",
+  "golden": 0.11260817961742496,
+  "documented": 0.11260817961742497,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h6_rmshe",
+  "func": "h6_rmshe",
+  "golden": 0.1303956291600913,
+  "documented": 0.13039562916009131,
+  "status": "agrees-with-doc"
+ },
+ {
+  "test": "test_h7_mhe",
+  "func": "h7_mhe",
+  "golden": 0.008498035739118379,
+  "documented": -0.003423338390788374,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h7_mahe",
+  "func": "h7_mahe",
+  "golden": 0.13962548671951047,
+  "documented": 0.12192215635769142,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h7_rmshe",
+  "func": "h7_rmshe",
+  "golden": 0.1595022224994545,
+  "documented": 0.14291341509906474,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h8_mhe",
+  "func": "h8_mhe",
+  "golden": 0.00582722450682403,
+  "documented": -0.00012293806411453612,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h8_mahe",
+  "func": "h8_mahe",
+  "golden": 0.09574319089337861,
+  "documented": 0.10477902272019919,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h8_rmshe",
+  "func": "h8_rmshe",
+  "golden": 0.1093729525710545,
+  "documented": 0.12011807056214201,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h10_mhe",
+  "func": "h10_mhe",
+  "golden": 0.002961767058151136,
+  "documented": -0.001585005592574553,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h10_mahe",
+  "func": "h10_mahe",
+  "golden": 0.09041652188064823,
+  "documented": 0.11285471199315099,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_h10_rmshe",
+  "func": "h10_rmshe",
+  "golden": 0.10210992896677833,
+  "documented": 0.13075244464542948,
+  "status": "CONTRADICTS-doc"
+ },
+ {
+  "test": "test_g_mean_diff",
+  "func": "g_mean_diff",
+  "golden": 0.9924930879953174,
+  "documented": null,
+  "status": "no-doc-rederivation"
+ },
+ {
+  "test": "test_mean_var",
+  "func": "mean_var",
+  "golden": 0.010417665529493766,
+  "documented": -0.04222837533054519,
+  "status": "CONTRADICTS-doc"
+ }
+]

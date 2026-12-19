@@ -1,0 +1,4970 @@
+[
+ {
+  "name": "me::formula_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.36
+ },
+ {
+  "name": "mae::formula_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.27
+ },
+ {
+  "name": "mse::formula_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "rmse::formula_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "ed::formula_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.43
+ },
+ {
+  "name": "mde::formula_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "mdae::formula_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "mdse::formula_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "nse::formula_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.54
+ },
+ {
+  "name": "nse_rel::formula_nse_rel",
+  "target": "HydroErr.HydroErr:nse_rel",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "d::formula_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "d1::formula_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "drel::formula_drel",
+  "target": "HydroErr.HydroErr:drel",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "lm_index::formula_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.46
+ },
+ {
+  "name": "d1_p::formula_d1_p",
+  "target": "HydroErr.HydroErr:d1_p",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "ve::formula_ve",
+  "target": "HydroErr.HydroErr:ve",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "mapd::formula_mapd",
+  "target": "HydroErr.HydroErr:mapd",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(4.0) != np.float64(400.0) (rtol=1e-07) s=[0.0, 1.0, 1.0, 1.0] o=[1.0, 0.0, 0.0, 0.0]",
+  "seconds": 0.33
+ },
+ {
+  "name": "mape::formula_mape",
+  "target": "HydroErr.HydroErr:mape",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.6
+ },
+ {
+  "name": "maape::formula_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "smape1::formula_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "smape2::formula_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "male::formula_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(0.2157615543388356) != np.float64(0.30409883108112334) (rtol=1e-07) s=[1.0, 2.0, 2.0, 2.0] o=[1.0, 3.0, 3.0, 3.0]",
+  "seconds": 0.31
+ },
+ {
+  "name": "mle::formula_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(-0.2157615543388356) != np.float64(-0.30409883108112334) (rtol=1e-07) s=[1.0, 2.0, 2.0, 2.0] o=[1.0, 3.0, 3.0, 3.0]",
+  "seconds": 0.46
+ },
+ {
+  "name": "msle::formula_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(0.06207073110761374) != np.float64(0.1233014654198741) (rtol=1e-07) s=[1.0, 2.0, 2.0, 2.0] o=[1.0, 3.0, 3.0, 3.0]",
+  "seconds": 0.25
+ },
+ {
+  "name": "mean_var::formula_mean_var",
+  "target": "HydroErr.HydroErr:mean_var",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(0.015517682776903435) != np.float64(0.13621799004269639) (rtol=1e-07) s=[1.0, 2.0, 2.0, 2.0] o=[1.0, 3.0, 3.0, 3.0]",
+  "seconds": 0.31
+ },
+ {
+  "name": "pearson_r::formula_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "r_squared::formula_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "spearman_r::formula_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.71
+ },
+ {
+  "name": "mb_r::formula_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.37
+ },
+ {
+  "name": "sa::formula_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(0.0) (rtol=1e-07) s=[0.0, 1.0, 1.0, 1.0] o=[0.0, 1.0, 1.0, 1.0]",
+  "seconds": 0.87
+ },
+ {
+  "name": "sc::formula_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(0.0) (rtol=1e-07) s=[0.0, 1.0, 1.0, 1.0] o=[0.0, 1.0, 1.0, 1.0]",
+  "seconds": 0.67
+ },
+ {
+  "name": "sga::formula_sga",
+  "target": "HydroErr.HydroErr:sga",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(0.0) (rtol=1e-07) s=[0.375, 0.0, 0.375, 0.375] o=[0.375, 0.0, 0.375, 0.375]",
+  "seconds": 0.28
+ },
+ {
+  "name": "ned::formula_ned",
+  "target": "HydroErr.HydroErr:ned",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "nrmse_range::formula_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "nrmse_mean::formula_nrmse_mean",
+  "target": "HydroErr.HydroErr:nrmse_mean",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.42
+ },
+ {
+  "name": "irmse::formula_irmse",
+  "target": "HydroErr.HydroErr:irmse",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "h1_mhe::formula_h1_mhe",
+  "target": "HydroErr.HydroErr:h1_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "h1_mahe::formula_h1_mahe",
+  "target": "HydroErr.HydroErr:h1_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "h1_rmshe::formula_h1_rmshe",
+  "target": "HydroErr.HydroErr:h1_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "h2_mhe::formula_h2_mhe",
+  "target": "HydroErr.HydroErr:h2_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.47
+ },
+ {
+  "name": "h2_mahe::formula_h2_mahe",
+  "target": "HydroErr.HydroErr:h2_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "h2_rmshe::formula_h2_rmshe",
+  "target": "HydroErr.HydroErr:h2_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "h3_mhe::formula_h3_mhe",
+  "target": "HydroErr.HydroErr:h3_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "h3_mahe::formula_h3_mahe",
+  "target": "HydroErr.HydroErr:h3_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.44
+ },
+ {
+  "name": "h3_rmshe::formula_h3_rmshe",
+  "target": "HydroErr.HydroErr:h3_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "h4_mhe::formula_h4_mhe",
+  "target": "HydroErr.HydroErr:h4_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "h4_mahe::formula_h4_mahe",
+  "target": "HydroErr.HydroErr:h4_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "h4_rmshe::formula_h4_rmshe",
+  "target": "HydroErr.HydroErr:h4_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.27
+ },
+ {
+  "name": "h5_mhe::formula_h5_mhe",
+  "target": "HydroErr.HydroErr:h5_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.39
+ },
+ {
+  "name": "h5_mahe::formula_h5_mahe",
+  "target": "HydroErr.HydroErr:h5_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.27
+ },
+ {
+  "name": "h5_rmshe::formula_h5_rmshe",
+  "target": "HydroErr.HydroErr:h5_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "h6_mhe::formula_h6_mhe",
+  "target": "HydroErr.HydroErr:h6_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.27
+ },
+ {
+  "name": "h6_mahe::formula_h6_mahe",
+  "target": "HydroErr.HydroErr:h6_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "h6_rmshe::formula_h6_rmshe",
+  "target": "HydroErr.HydroErr:h6_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.49
+ },
+ {
+  "name": "h7_mhe::formula_h7_mhe",
+  "target": "HydroErr.HydroErr:h7_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(-2.5) != np.float64(-2.0) (rtol=1e-07) s=[1.0, 0.5, 0.5, 0.5] o=[2.0, 1.0, 2.0, 2.0]",
+  "seconds": 0.24
+ },
+ {
+  "name": "h7_mahe::formula_h7_mahe",
+  "target": "HydroErr.HydroErr:h7_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(2.5) != np.float64(2.0) (rtol=1e-07) s=[1.0, 0.5, 0.5, 0.5] o=[2.0, 1.0, 2.0, 2.0]",
+  "seconds": 0.22
+ },
+ {
+  "name": "h7_rmshe::formula_h7_rmshe",
+  "target": "HydroErr.HydroErr:h7_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(2.5495097567963922) != np.float64(2.23606797749979) (rtol=1e-07) s=[1.0, 0.5, 0.5, 0.5] o=[2.0, 1.0, 2.0, 2.0]",
+  "seconds": 0.22
+ },
+ {
+  "name": "h8_mhe::formula_h8_mhe",
+  "target": "HydroErr.HydroErr:h8_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(-1.0) != np.float64(-0.5) (rtol=1e-07) s=[1.0, 0.5, 0.5, 0.5] o=[2.0, 1.0, 1.0, 1.0]",
+  "seconds": 0.21
+ },
+ {
+  "name": "h8_mahe::formula_h8_mahe",
+  "target": "HydroErr.HydroErr:h8_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(1.0) != np.float64(0.5) (rtol=1e-07) s=[1.0, 0.5, 0.5, 0.5] o=[2.0, 1.0, 1.0, 1.0]",
+  "seconds": 0.33
+ },
+ {
+  "name": "h8_rmshe::formula_h8_rmshe",
+  "target": "HydroErr.HydroErr:h8_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(1.0) != np.float64(0.5) (rtol=1e-07) s=[1.0, 0.5, 0.5, 0.5] o=[2.0, 1.0, 1.0, 1.0]",
+  "seconds": 0.21
+ },
+ {
+  "name": "h10_mhe::formula_h10_mhe",
+  "target": "HydroErr.HydroErr:h10_mhe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(-0.2157615543388356) != np.float64(-0.30409883108112334) (rtol=1e-07) s=[1.0, 2.0, 2.0, 2.0] o=[1.0, 3.0, 3.0, 3.0]",
+  "seconds": 0.25
+ },
+ {
+  "name": "h10_mahe::formula_h10_mahe",
+  "target": "HydroErr.HydroErr:h10_mahe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(0.2157615543388356) != np.float64(0.30409883108112334) (rtol=1e-07) s=[1.0, 2.0, 2.0, 2.0] o=[1.0, 3.0, 3.0, 3.0]",
+  "seconds": 0.26
+ },
+ {
+  "name": "h10_rmshe::formula_h10_rmshe",
+  "target": "HydroErr.HydroErr:h10_rmshe",
+  "kind": "differential",
+  "source": "HydroErr docstring formula (re-derived in numpy)",
+  "status": "fail",
+  "detail": "np.float64(0.2491399829565976) != np.float64(0.3511430839698742) (rtol=1e-07) s=[1.0, 2.0, 2.0, 2.0] o=[1.0, 3.0, 3.0, 3.0]",
+  "seconds": 0.26
+ },
+ {
+  "name": "acc::contract_nan_acc",
+  "target": "HydroErr.HydroErr:acc",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "acc::contract_negzero_acc",
+  "target": "HydroErr.HydroErr:acc",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "acc::contract_io_acc",
+  "target": "HydroErr.HydroErr:acc",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "acc::perm_acc",
+  "target": "HydroErr.HydroErr:acc",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "d::contract_nan_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "d::contract_negzero_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "d::contract_io_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "d::perm_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "d1::contract_nan_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "d1::contract_negzero_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "d1::contract_io_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "d1::perm_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "d1_p::contract_nan_d1_p",
+  "target": "HydroErr.HydroErr:d1_p",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "d1_p::contract_negzero_d1_p",
+  "target": "HydroErr.HydroErr:d1_p",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "d1_p::contract_io_d1_p",
+  "target": "HydroErr.HydroErr:d1_p",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "d1_p::perm_d1_p",
+  "target": "HydroErr.HydroErr:d1_p",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "dmod::contract_nan_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "dmod::contract_negzero_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "dmod::contract_io_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "dmod::perm_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "dr::contract_nan_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "dr::contract_negzero_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "dr::contract_io_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "dr::perm_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "drel::contract_nan_drel",
+  "target": "HydroErr.HydroErr:drel",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "drel::contract_negzero_drel",
+  "target": "HydroErr.HydroErr:drel",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "drel::contract_io_drel",
+  "target": "HydroErr.HydroErr:drel",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.25
+ },
+ {
+  "name": "drel::perm_drel",
+  "target": "HydroErr.HydroErr:drel",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "ed::contract_nan_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "ed::contract_negzero_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "ed::contract_io_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "ed::perm_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "g_mean_diff::contract_nan_g_mean_diff",
+  "target": "HydroErr.HydroErr:g_mean_diff",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.24
+ },
+ {
+  "name": "g_mean_diff::contract_negzero_g_mean_diff",
+  "target": "HydroErr.HydroErr:g_mean_diff",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.25
+ },
+ {
+  "name": "g_mean_diff::contract_io_g_mean_diff",
+  "target": "HydroErr.HydroErr:g_mean_diff",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "g_mean_diff::perm_g_mean_diff",
+  "target": "HydroErr.HydroErr:g_mean_diff",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.25
+ },
+ {
+  "name": "irmse::contract_nan_irmse",
+  "target": "HydroErr.HydroErr:irmse",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "irmse::contract_negzero_irmse",
+  "target": "HydroErr.HydroErr:irmse",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "irmse::contract_io_irmse",
+  "target": "HydroErr.HydroErr:irmse",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "kge_2009::contract_nan_kge_2009",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "kge_2009::contract_negzero_kge_2009",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "kge_2009::contract_io_kge_2009",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "kge_2009::perm_kge_2009",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "kge_2012::contract_nan_kge_2012",
+  "target": "HydroErr.HydroErr:kge_2012",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "kge_2012::contract_negzero_kge_2012",
+  "target": "HydroErr.HydroErr:kge_2012",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "kge_2012::contract_io_kge_2012",
+  "target": "HydroErr.HydroErr:kge_2012",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "kge_2012::perm_kge_2012",
+  "target": "HydroErr.HydroErr:kge_2012",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "lm_index::contract_nan_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "lm_index::contract_negzero_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "lm_index::contract_io_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "lm_index::perm_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "maape::contract_nan_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.34
+ },
+ {
+  "name": "maape::contract_negzero_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.24
+ },
+ {
+  "name": "maape::contract_io_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "maape::perm_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "mae::contract_nan_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mae::contract_negzero_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "mae::contract_io_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mae::perm_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "male::contract_nan_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "male::contract_negzero_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.38
+ },
+ {
+  "name": "male::contract_io_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "male::perm_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "mapd::contract_nan_mapd",
+  "target": "HydroErr.HydroErr:mapd",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mapd::contract_negzero_mapd",
+  "target": "HydroErr.HydroErr:mapd",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "mapd::contract_io_mapd",
+  "target": "HydroErr.HydroErr:mapd",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mapd::perm_mapd",
+  "target": "HydroErr.HydroErr:mapd",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "mape::contract_nan_mape",
+  "target": "HydroErr.HydroErr:mape",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "mape::contract_negzero_mape",
+  "target": "HydroErr.HydroErr:mape",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "mape::contract_io_mape",
+  "target": "HydroErr.HydroErr:mape",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mape::perm_mape",
+  "target": "HydroErr.HydroErr:mape",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mase::contract_nan_mase",
+  "target": "HydroErr.HydroErr:mase",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "mase::contract_negzero_mase",
+  "target": "HydroErr.HydroErr:mase",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "mase::contract_io_mase",
+  "target": "HydroErr.HydroErr:mase",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "mb_r::contract_nan_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mb_r::contract_negzero_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "mb_r::contract_io_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mb_r::perm_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "mdae::contract_nan_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mdae::contract_negzero_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "mdae::contract_io_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "mdae::perm_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mde::contract_nan_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mde::contract_negzero_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "mde::contract_io_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "mde::perm_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.34
+ },
+ {
+  "name": "mdse::contract_nan_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mdse::contract_negzero_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "mdse::contract_io_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mdse::perm_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "me::contract_nan_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "me::contract_negzero_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "me::contract_io_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "me::perm_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "mean_var::contract_nan_mean_var",
+  "target": "HydroErr.HydroErr:mean_var",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mean_var::contract_negzero_mean_var",
+  "target": "HydroErr.HydroErr:mean_var",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "mean_var::contract_io_mean_var",
+  "target": "HydroErr.HydroErr:mean_var",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mean_var::perm_mean_var",
+  "target": "HydroErr.HydroErr:mean_var",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "mle::contract_nan_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mle::contract_negzero_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "mle::contract_io_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "mle::perm_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "mse::contract_nan_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "mse::contract_negzero_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "mse::contract_io_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mse::perm_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "msle::contract_nan_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "msle::contract_negzero_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "msle::contract_io_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "msle::perm_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "ned::contract_nan_ned",
+  "target": "HydroErr.HydroErr:ned",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "ned::contract_negzero_ned",
+  "target": "HydroErr.HydroErr:ned",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "ned::contract_io_ned",
+  "target": "HydroErr.HydroErr:ned",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "ned::perm_ned",
+  "target": "HydroErr.HydroErr:ned",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "nrmse_iqr::contract_nan_nrmse_iqr",
+  "target": "HydroErr.HydroErr:nrmse_iqr",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "nrmse_iqr::contract_negzero_nrmse_iqr",
+  "target": "HydroErr.HydroErr:nrmse_iqr",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "nrmse_iqr::contract_io_nrmse_iqr",
+  "target": "HydroErr.HydroErr:nrmse_iqr",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "nrmse_iqr::perm_nrmse_iqr",
+  "target": "HydroErr.HydroErr:nrmse_iqr",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.48
+ },
+ {
+  "name": "nrmse_mean::contract_nan_nrmse_mean",
+  "target": "HydroErr.HydroErr:nrmse_mean",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "nrmse_mean::contract_negzero_nrmse_mean",
+  "target": "HydroErr.HydroErr:nrmse_mean",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "nrmse_mean::contract_io_nrmse_mean",
+  "target": "HydroErr.HydroErr:nrmse_mean",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "nrmse_mean::perm_nrmse_mean",
+  "target": "HydroErr.HydroErr:nrmse_mean",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "nrmse_range::contract_nan_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "nrmse_range::contract_negzero_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "nrmse_range::contract_io_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "nrmse_range::perm_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.37
+ },
+ {
+  "name": "nse::contract_nan_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "nse::contract_negzero_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "nse::contract_io_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "nse::perm_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "nse_mod::contract_nan_nse_mod",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "nse_mod::contract_negzero_nse_mod",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "nse_mod::contract_io_nse_mod",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "nse_mod::perm_nse_mod",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "nse_rel::contract_nan_nse_rel",
+  "target": "HydroErr.HydroErr:nse_rel",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.38
+ },
+ {
+  "name": "nse_rel::contract_negzero_nse_rel",
+  "target": "HydroErr.HydroErr:nse_rel",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "nse_rel::contract_io_nse_rel",
+  "target": "HydroErr.HydroErr:nse_rel",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "nse_rel::perm_nse_rel",
+  "target": "HydroErr.HydroErr:nse_rel",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "pearson_r::contract_nan_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "pearson_r::contract_negzero_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "pearson_r::contract_io_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "pearson_r::perm_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "r_squared::contract_nan_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "r_squared::contract_negzero_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "r_squared::contract_io_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "r_squared::perm_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "rmse::contract_nan_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "rmse::contract_negzero_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "rmse::contract_io_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "rmse::perm_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "rmsle::contract_nan_rmsle",
+  "target": "HydroErr.HydroErr:rmsle",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "rmsle::contract_negzero_rmsle",
+  "target": "HydroErr.HydroErr:rmsle",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "rmsle::contract_io_rmsle",
+  "target": "HydroErr.HydroErr:rmsle",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "rmsle::perm_rmsle",
+  "target": "HydroErr.HydroErr:rmsle",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "sa::contract_nan_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "sa::contract_negzero_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "sa::contract_io_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "sa::perm_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(0.0) (rtol=1e-09) perm=[0, 1, 2, 3, 4, 6, 5, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]",
+  "seconds": 5.73
+ },
+ {
+  "name": "sc::contract_nan_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "sc::contract_negzero_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.26
+ },
+ {
+  "name": "sc::contract_io_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "sc::perm_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "fail",
+  "detail": "np.float64(3.1415926170895516) != np.float64(3.1415926237874707) (rtol=1e-09) perm=[0, 1, 2, 4, 5, 3, 6, 7, 8, 9, 10, 11, 12]",
+  "seconds": 1.48
+ },
+ {
+  "name": "sga::contract_nan_sga",
+  "target": "HydroErr.HydroErr:sga",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "sga::contract_negzero_sga",
+  "target": "HydroErr.HydroErr:sga",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "sga::contract_io_sga",
+  "target": "HydroErr.HydroErr:sga",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "sid::contract_nan_sid",
+  "target": "HydroErr.HydroErr:sid",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "sid::contract_negzero_sid",
+  "target": "HydroErr.HydroErr:sid",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "sid::contract_io_sid",
+  "target": "HydroErr.HydroErr:sid",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "sid::perm_sid",
+  "target": "HydroErr.HydroErr:sid",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "smape1::contract_nan_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "smape1::contract_negzero_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "smape1::contract_io_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "smape1::perm_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "smape2::contract_nan_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "smape2::contract_negzero_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "smape2::contract_io_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "smape2::perm_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "spearman_r::contract_nan_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "spearman_r::contract_negzero_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.26
+ },
+ {
+  "name": "spearman_r::contract_io_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.13
+ },
+ {
+  "name": "spearman_r::perm_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.38
+ },
+ {
+  "name": "ve::contract_nan_ve",
+  "target": "HydroErr.HydroErr:ve",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "ve::contract_negzero_ve",
+  "target": "HydroErr.HydroErr:ve",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "ve::contract_io_ve",
+  "target": "HydroErr.HydroErr:ve",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "ve::perm_ve",
+  "target": "HydroErr.HydroErr:ve",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "watt_m::contract_nan_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "watt_m::contract_negzero_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "watt_m::contract_io_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "watt_m::perm_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "h1_mhe::contract_nan_h1_mhe",
+  "target": "HydroErr.HydroErr:h1_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h1_mhe::contract_negzero_h1_mhe",
+  "target": "HydroErr.HydroErr:h1_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h1_mhe::contract_io_h1_mhe",
+  "target": "HydroErr.HydroErr:h1_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h1_mhe::perm_h1_mhe",
+  "target": "HydroErr.HydroErr:h1_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h1_mahe::contract_nan_h1_mahe",
+  "target": "HydroErr.HydroErr:h1_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h1_mahe::contract_negzero_h1_mahe",
+  "target": "HydroErr.HydroErr:h1_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "h1_mahe::contract_io_h1_mahe",
+  "target": "HydroErr.HydroErr:h1_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h1_mahe::perm_h1_mahe",
+  "target": "HydroErr.HydroErr:h1_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h1_rmshe::contract_nan_h1_rmshe",
+  "target": "HydroErr.HydroErr:h1_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "h1_rmshe::contract_negzero_h1_rmshe",
+  "target": "HydroErr.HydroErr:h1_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h1_rmshe::contract_io_h1_rmshe",
+  "target": "HydroErr.HydroErr:h1_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h1_rmshe::perm_h1_rmshe",
+  "target": "HydroErr.HydroErr:h1_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h2_mhe::contract_nan_h2_mhe",
+  "target": "HydroErr.HydroErr:h2_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h2_mhe::contract_negzero_h2_mhe",
+  "target": "HydroErr.HydroErr:h2_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h2_mhe::contract_io_h2_mhe",
+  "target": "HydroErr.HydroErr:h2_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "h2_mhe::perm_h2_mhe",
+  "target": "HydroErr.HydroErr:h2_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h2_mahe::contract_nan_h2_mahe",
+  "target": "HydroErr.HydroErr:h2_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.34
+ },
+ {
+  "name": "h2_mahe::contract_negzero_h2_mahe",
+  "target": "HydroErr.HydroErr:h2_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h2_mahe::contract_io_h2_mahe",
+  "target": "HydroErr.HydroErr:h2_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h2_mahe::perm_h2_mahe",
+  "target": "HydroErr.HydroErr:h2_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h2_rmshe::contract_nan_h2_rmshe",
+  "target": "HydroErr.HydroErr:h2_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h2_rmshe::contract_negzero_h2_rmshe",
+  "target": "HydroErr.HydroErr:h2_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h2_rmshe::contract_io_h2_rmshe",
+  "target": "HydroErr.HydroErr:h2_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h2_rmshe::perm_h2_rmshe",
+  "target": "HydroErr.HydroErr:h2_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h3_mhe::contract_nan_h3_mhe",
+  "target": "HydroErr.HydroErr:h3_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "h3_mhe::contract_negzero_h3_mhe",
+  "target": "HydroErr.HydroErr:h3_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h3_mhe::contract_io_h3_mhe",
+  "target": "HydroErr.HydroErr:h3_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "h3_mhe::perm_h3_mhe",
+  "target": "HydroErr.HydroErr:h3_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h3_mahe::contract_nan_h3_mahe",
+  "target": "HydroErr.HydroErr:h3_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h3_mahe::contract_negzero_h3_mahe",
+  "target": "HydroErr.HydroErr:h3_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h3_mahe::contract_io_h3_mahe",
+  "target": "HydroErr.HydroErr:h3_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h3_mahe::perm_h3_mahe",
+  "target": "HydroErr.HydroErr:h3_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h3_rmshe::contract_nan_h3_rmshe",
+  "target": "HydroErr.HydroErr:h3_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h3_rmshe::contract_negzero_h3_rmshe",
+  "target": "HydroErr.HydroErr:h3_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.37
+ },
+ {
+  "name": "h3_rmshe::contract_io_h3_rmshe",
+  "target": "HydroErr.HydroErr:h3_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h3_rmshe::perm_h3_rmshe",
+  "target": "HydroErr.HydroErr:h3_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h4_mhe::contract_nan_h4_mhe",
+  "target": "HydroErr.HydroErr:h4_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h4_mhe::contract_negzero_h4_mhe",
+  "target": "HydroErr.HydroErr:h4_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h4_mhe::contract_io_h4_mhe",
+  "target": "HydroErr.HydroErr:h4_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h4_mhe::perm_h4_mhe",
+  "target": "HydroErr.HydroErr:h4_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h4_mahe::contract_nan_h4_mahe",
+  "target": "HydroErr.HydroErr:h4_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h4_mahe::contract_negzero_h4_mahe",
+  "target": "HydroErr.HydroErr:h4_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.36
+ },
+ {
+  "name": "h4_mahe::contract_io_h4_mahe",
+  "target": "HydroErr.HydroErr:h4_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "h4_mahe::perm_h4_mahe",
+  "target": "HydroErr.HydroErr:h4_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h4_rmshe::contract_nan_h4_rmshe",
+  "target": "HydroErr.HydroErr:h4_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h4_rmshe::contract_negzero_h4_rmshe",
+  "target": "HydroErr.HydroErr:h4_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h4_rmshe::contract_io_h4_rmshe",
+  "target": "HydroErr.HydroErr:h4_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h4_rmshe::perm_h4_rmshe",
+  "target": "HydroErr.HydroErr:h4_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h5_mhe::contract_nan_h5_mhe",
+  "target": "HydroErr.HydroErr:h5_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "h5_mhe::contract_negzero_h5_mhe",
+  "target": "HydroErr.HydroErr:h5_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "h5_mhe::contract_io_h5_mhe",
+  "target": "HydroErr.HydroErr:h5_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "h5_mhe::perm_h5_mhe",
+  "target": "HydroErr.HydroErr:h5_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h5_mahe::contract_nan_h5_mahe",
+  "target": "HydroErr.HydroErr:h5_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h5_mahe::contract_negzero_h5_mahe",
+  "target": "HydroErr.HydroErr:h5_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h5_mahe::contract_io_h5_mahe",
+  "target": "HydroErr.HydroErr:h5_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h5_mahe::perm_h5_mahe",
+  "target": "HydroErr.HydroErr:h5_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h5_rmshe::contract_nan_h5_rmshe",
+  "target": "HydroErr.HydroErr:h5_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h5_rmshe::contract_negzero_h5_rmshe",
+  "target": "HydroErr.HydroErr:h5_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h5_rmshe::contract_io_h5_rmshe",
+  "target": "HydroErr.HydroErr:h5_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "h5_rmshe::perm_h5_rmshe",
+  "target": "HydroErr.HydroErr:h5_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h6_mhe::contract_nan_h6_mhe",
+  "target": "HydroErr.HydroErr:h6_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h6_mhe::contract_negzero_h6_mhe",
+  "target": "HydroErr.HydroErr:h6_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h6_mhe::contract_io_h6_mhe",
+  "target": "HydroErr.HydroErr:h6_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h6_mhe::perm_h6_mhe",
+  "target": "HydroErr.HydroErr:h6_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h6_mahe::contract_nan_h6_mahe",
+  "target": "HydroErr.HydroErr:h6_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h6_mahe::contract_negzero_h6_mahe",
+  "target": "HydroErr.HydroErr:h6_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h6_mahe::contract_io_h6_mahe",
+  "target": "HydroErr.HydroErr:h6_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h6_mahe::perm_h6_mahe",
+  "target": "HydroErr.HydroErr:h6_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "h6_rmshe::contract_nan_h6_rmshe",
+  "target": "HydroErr.HydroErr:h6_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h6_rmshe::contract_negzero_h6_rmshe",
+  "target": "HydroErr.HydroErr:h6_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h6_rmshe::contract_io_h6_rmshe",
+  "target": "HydroErr.HydroErr:h6_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h6_rmshe::perm_h6_rmshe",
+  "target": "HydroErr.HydroErr:h6_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h7_mhe::contract_nan_h7_mhe",
+  "target": "HydroErr.HydroErr:h7_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h7_mhe::contract_negzero_h7_mhe",
+  "target": "HydroErr.HydroErr:h7_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h7_mhe::contract_io_h7_mhe",
+  "target": "HydroErr.HydroErr:h7_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h7_mhe::perm_h7_mhe",
+  "target": "HydroErr.HydroErr:h7_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "h7_mahe::contract_nan_h7_mahe",
+  "target": "HydroErr.HydroErr:h7_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h7_mahe::contract_negzero_h7_mahe",
+  "target": "HydroErr.HydroErr:h7_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h7_mahe::contract_io_h7_mahe",
+  "target": "HydroErr.HydroErr:h7_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "h7_mahe::perm_h7_mahe",
+  "target": "HydroErr.HydroErr:h7_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "h7_rmshe::contract_nan_h7_rmshe",
+  "target": "HydroErr.HydroErr:h7_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "h7_rmshe::contract_negzero_h7_rmshe",
+  "target": "HydroErr.HydroErr:h7_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h7_rmshe::contract_io_h7_rmshe",
+  "target": "HydroErr.HydroErr:h7_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h7_rmshe::perm_h7_rmshe",
+  "target": "HydroErr.HydroErr:h7_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "h8_mhe::contract_nan_h8_mhe",
+  "target": "HydroErr.HydroErr:h8_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h8_mhe::contract_negzero_h8_mhe",
+  "target": "HydroErr.HydroErr:h8_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h8_mhe::contract_io_h8_mhe",
+  "target": "HydroErr.HydroErr:h8_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h8_mhe::perm_h8_mhe",
+  "target": "HydroErr.HydroErr:h8_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h8_mahe::contract_nan_h8_mahe",
+  "target": "HydroErr.HydroErr:h8_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "h8_mahe::contract_negzero_h8_mahe",
+  "target": "HydroErr.HydroErr:h8_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h8_mahe::contract_io_h8_mahe",
+  "target": "HydroErr.HydroErr:h8_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h8_mahe::perm_h8_mahe",
+  "target": "HydroErr.HydroErr:h8_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "h8_rmshe::contract_nan_h8_rmshe",
+  "target": "HydroErr.HydroErr:h8_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h8_rmshe::contract_negzero_h8_rmshe",
+  "target": "HydroErr.HydroErr:h8_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h8_rmshe::contract_io_h8_rmshe",
+  "target": "HydroErr.HydroErr:h8_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h8_rmshe::perm_h8_rmshe",
+  "target": "HydroErr.HydroErr:h8_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h10_mhe::contract_nan_h10_mhe",
+  "target": "HydroErr.HydroErr:h10_mhe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h10_mhe::contract_negzero_h10_mhe",
+  "target": "HydroErr.HydroErr:h10_mhe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.26
+ },
+ {
+  "name": "h10_mhe::contract_io_h10_mhe",
+  "target": "HydroErr.HydroErr:h10_mhe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "h10_mhe::perm_h10_mhe",
+  "target": "HydroErr.HydroErr:h10_mhe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "h10_mahe::contract_nan_h10_mahe",
+  "target": "HydroErr.HydroErr:h10_mahe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "h10_mahe::contract_negzero_h10_mahe",
+  "target": "HydroErr.HydroErr:h10_mahe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "h10_mahe::contract_io_h10_mahe",
+  "target": "HydroErr.HydroErr:h10_mahe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h10_mahe::perm_h10_mahe",
+  "target": "HydroErr.HydroErr:h10_mahe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "h10_rmshe::contract_nan_h10_rmshe",
+  "target": "HydroErr.HydroErr:h10_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: replace_nan=None removes the i-th pair when either value is NaN",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.24
+ },
+ {
+  "name": "h10_rmshe::contract_negzero_h10_rmshe",
+  "target": "HydroErr.HydroErr:h10_rmshe",
+  "kind": "contract",
+  "source": "parameter docs: remove_neg / remove_zero drop the i-th pair",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "h10_rmshe::contract_io_h10_rmshe",
+  "target": "HydroErr.HydroErr:h10_rmshe",
+  "kind": "contract",
+  "source": "signature: accepts NDArray or Sequence; inputs are read-only by convention",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "h10_rmshe::perm_h10_rmshe",
+  "target": "HydroErr.HydroErr:h10_rmshe",
+  "kind": "metamorphic",
+  "source": "formula is a sum/median over pairs: invariant to reordering pairs",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.24
+ },
+ {
+  "name": "nse::perfect_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "nse_mod::perfect_nse_mod",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "nse_rel::perfect_nse_rel",
+  "target": "HydroErr.HydroErr:nse_rel",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "d::perfect_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.07
+ },
+ {
+  "name": "d1::perfect_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "dmod::perfect_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "dr::perfect_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "drel::perfect_drel",
+  "target": "HydroErr.HydroErr:drel",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "lm_index::perfect_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "d1_p::perfect_d1_p",
+  "target": "HydroErr.HydroErr:d1_p",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "kge_2009::perfect_kge_2009",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "kge_2012::perfect_kge_2012",
+  "target": "HydroErr.HydroErr:kge_2012",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "pearson_r::perfect_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "r_squared::perfect_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "spearman_r::perfect_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "acc::perfect_acc",
+  "target": "HydroErr.HydroErr:acc",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "fail",
+  "detail": "np.float64(0.7999999999999995) != np.float64(1.0) (rtol=1e-09) S=O=[1.0, 2.0, 2.0, 2.0, 2.0]",
+  "seconds": 0.58
+ },
+ {
+  "name": "watt_m::perfect_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "ve::perfect_ve",
+  "target": "HydroErr.HydroErr:ve",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "mb_r::perfect_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "me::perfect_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mae::perfect_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "mse::perfect_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "rmse::perfect_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "ed::perfect_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "mde::perfect_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mdae::perfect_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "mdse::perfect_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.13
+ },
+ {
+  "name": "mape::perfect_mape",
+  "target": "HydroErr.HydroErr:mape",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "mapd::perfect_mapd",
+  "target": "HydroErr.HydroErr:mapd",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "maape::perfect_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "smape1::perfect_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "smape2::perfect_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.07
+ },
+ {
+  "name": "male::perfect_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "mle::perfect_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "msle::perfect_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "rmsle::perfect_rmsle",
+  "target": "HydroErr.HydroErr:rmsle",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "sa::perfect_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "fail",
+  "detail": "np.float64(2.1073424255447017e-08) != np.float64(0.0) (rtol=1e-09) S=O=[1.0, 0.5, 0.5, 0.5, 0.5]",
+  "seconds": 0.31
+ },
+ {
+  "name": "sc::perfect_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "fail",
+  "detail": "np.float64(1.4901161193847656e-08) != np.float64(0.0) (rtol=1e-09) S=O=[1.0, 0.5, 0.5, 0.5, 0.5]",
+  "seconds": 0.17
+ },
+ {
+  "name": "sga::perfect_sga",
+  "target": "HydroErr.HydroErr:sga",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "fail",
+  "detail": "np.float64(2.1073424255447017e-08) != np.float64(0.0) (rtol=1e-09) S=O=[2.0, 1.0, 2.0, 2.0, 2.0]",
+  "seconds": 0.34
+ },
+ {
+  "name": "ned::perfect_ned",
+  "target": "HydroErr.HydroErr:ned",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.24
+ },
+ {
+  "name": "sid::perfect_sid",
+  "target": "HydroErr.HydroErr:sid",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "irmse::perfect_irmse",
+  "target": "HydroErr.HydroErr:irmse",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mase::perfect_mase",
+  "target": "HydroErr.HydroErr:mase",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "nrmse_iqr::perfect_nrmse_iqr",
+  "target": "HydroErr.HydroErr:nrmse_iqr",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(0.0) (rtol=1e-09) S=O=[1.0, 2.0, 2.0, 2.0, 2.0]",
+  "seconds": 0.16
+ },
+ {
+  "name": "nrmse_mean::perfect_nrmse_mean",
+  "target": "HydroErr.HydroErr:nrmse_mean",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.09
+ },
+ {
+  "name": "nrmse_range::perfect_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "mean_var::perfect_mean_var",
+  "target": "HydroErr.HydroErr:mean_var",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.08
+ },
+ {
+  "name": "g_mean_diff::perfect_g_mean_diff",
+  "target": "HydroErr.HydroErr:g_mean_diff",
+  "kind": "identity",
+  "source": "docstring Range/Notes: value for a perfect simulation (S=O)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.1
+ },
+ {
+  "name": "pearson_r::bound_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "r_squared::bound_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "spearman_r::bound_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.5
+ },
+ {
+  "name": "acc::bound_acc",
+  "target": "HydroErr.HydroErr:acc",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "d::bound_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "d1::bound_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "dmod::bound_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.45
+ },
+ {
+  "name": "dr::bound_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "maape::bound_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "smape1::bound_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "smape2::bound_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "watt_m::bound_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.47
+ },
+ {
+  "name": "mb_r::bound_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "fail",
+  "detail": "-0.33333333333333326 outside documented range [0, 1] s=[2.0, 1.0, 1.0, 1.0] o=[1.0, 2.0, 1.0, 1.0]",
+  "seconds": 0.26
+ },
+ {
+  "name": "mae::bound_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "rmse::bound_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "mse::bound_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "bound",
+  "source": "docstring **Range:** line",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "me::scale_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "mae::scale_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "rmse::scale_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "ed::scale_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "mde::scale_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "mdae::scale_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "mse::scale_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "mdse::scale_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "metamorphic",
+  "source": "docstring Range: 'data units'; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "nse::scale_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "nse_mod::scale_nse_mod",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "nse_rel::scale_nse_rel",
+  "target": "HydroErr.HydroErr:nse_rel",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "d::scale_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "d1::scale_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "dmod::scale_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "dr::scale_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "drel::scale_drel",
+  "target": "HydroErr.HydroErr:drel",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "lm_index::scale_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "ve::scale_ve",
+  "target": "HydroErr.HydroErr:ve",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "mapd::scale_mapd",
+  "target": "HydroErr.HydroErr:mapd",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "mape::scale_mape",
+  "target": "HydroErr.HydroErr:mape",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "maape::scale_maape",
+  "target": "HydroErr.HydroErr:maape",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "smape1::scale_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "smape2::scale_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "pearson_r::scale_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "r_squared::scale_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "spearman_r::scale_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "kge_2009::scale_kge_2009",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "kge_2012::scale_kge_2012",
+  "target": "HydroErr.HydroErr:kge_2012",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "sa::scale_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(0.0) != np.float64(2.1073424255447017e-08) (rtol=1e-08) c=0.001",
+  "seconds": 0.83
+ },
+ {
+  "name": "sc::scale_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(3.141592638688632) (rtol=1e-08) c=0.001",
+  "seconds": 1.32
+ },
+ {
+  "name": "sga::scale_sga",
+  "target": "HydroErr.HydroErr:sga",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(0.0) != np.float64(2.1073424255447017e-08) (rtol=1e-08) c=0.001",
+  "seconds": 0.26
+ },
+ {
+  "name": "ned::scale_ned",
+  "target": "HydroErr.HydroErr:ned",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "nrmse_iqr::scale_nrmse_iqr",
+  "target": "HydroErr.HydroErr:nrmse_iqr",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "nrmse_mean::scale_nrmse_mean",
+  "target": "HydroErr.HydroErr:nrmse_mean",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "nrmse_range::scale_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "mase::scale_mase",
+  "target": "HydroErr.HydroErr:mase",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "irmse::scale_irmse",
+  "target": "HydroErr.HydroErr:irmse",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "watt_m::scale_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.36
+ },
+ {
+  "name": "mb_r::scale_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "acc::scale_acc",
+  "target": "HydroErr.HydroErr:acc",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "male::scale_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(0.0007980050537003382) != np.float64(0.23014565796142464) (rtol=1e-08) c=0.001",
+  "seconds": 0.55
+ },
+ {
+  "name": "mle::scale_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(0.0005991013977537138) != np.float64(0.24327906486489867) (rtol=1e-08) c=0.001",
+  "seconds": 0.62
+ },
+ {
+  "name": "msle::scale_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(7.960150821640996e-07) != np.float64(0.06620877984812132) (rtol=1e-08) c=0.001",
+  "seconds": 0.68
+ },
+ {
+  "name": "mean_var::scale_mean_var",
+  "target": "HydroErr.HydroErr:mean_var",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(1.5920301643281992e-07) != np.float64(0.013241755969624264) (rtol=1e-08) c=0.001",
+  "seconds": 0.51
+ },
+ {
+  "name": "h1_mhe::scale_h1_mhe",
+  "target": "HydroErr.HydroErr:h1_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h1_mahe::scale_h1_mahe",
+  "target": "HydroErr.HydroErr:h1_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h1_rmshe::scale_h1_rmshe",
+  "target": "HydroErr.HydroErr:h1_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.28
+ },
+ {
+  "name": "h2_mhe::scale_h2_mhe",
+  "target": "HydroErr.HydroErr:h2_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "h2_mahe::scale_h2_mahe",
+  "target": "HydroErr.HydroErr:h2_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "h2_rmshe::scale_h2_rmshe",
+  "target": "HydroErr.HydroErr:h2_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h3_mhe::scale_h3_mhe",
+  "target": "HydroErr.HydroErr:h3_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h3_mahe::scale_h3_mahe",
+  "target": "HydroErr.HydroErr:h3_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "h3_rmshe::scale_h3_rmshe",
+  "target": "HydroErr.HydroErr:h3_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h4_mhe::scale_h4_mhe",
+  "target": "HydroErr.HydroErr:h4_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "h4_mahe::scale_h4_mahe",
+  "target": "HydroErr.HydroErr:h4_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h4_rmshe::scale_h4_rmshe",
+  "target": "HydroErr.HydroErr:h4_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "h5_mhe::scale_h5_mhe",
+  "target": "HydroErr.HydroErr:h5_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.31
+ },
+ {
+  "name": "h5_mahe::scale_h5_mahe",
+  "target": "HydroErr.HydroErr:h5_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h5_rmshe::scale_h5_rmshe",
+  "target": "HydroErr.HydroErr:h5_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h6_mhe::scale_h6_mhe",
+  "target": "HydroErr.HydroErr:h6_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "h6_mahe::scale_h6_mahe",
+  "target": "HydroErr.HydroErr:h6_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "h6_rmshe::scale_h6_rmshe",
+  "target": "HydroErr.HydroErr:h6_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h7_mhe::scale_h7_mhe",
+  "target": "HydroErr.HydroErr:h7_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "h7_mahe::scale_h7_mahe",
+  "target": "HydroErr.HydroErr:h7_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "h7_rmshe::scale_h7_rmshe",
+  "target": "HydroErr.HydroErr:h7_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "h8_mhe::scale_h8_mhe",
+  "target": "HydroErr.HydroErr:h8_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.34
+ },
+ {
+  "name": "h8_mahe::scale_h8_mahe",
+  "target": "HydroErr.HydroErr:h8_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "h8_rmshe::scale_h8_rmshe",
+  "target": "HydroErr.HydroErr:h8_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "h10_mhe::scale_h10_mhe",
+  "target": "HydroErr.HydroErr:h10_mhe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(0.0005991013977537138) != np.float64(0.24327906486489867) (rtol=1e-08) c=0.001",
+  "seconds": 0.62
+ },
+ {
+  "name": "h10_mahe::scale_h10_mahe",
+  "target": "HydroErr.HydroErr:h10_mahe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(0.0007980050537003382) != np.float64(0.23014565796142464) (rtol=1e-08) c=0.001",
+  "seconds": 0.5
+ },
+ {
+  "name": "h10_rmshe::scale_h10_rmshe",
+  "target": "HydroErr.HydroErr:h10_rmshe",
+  "kind": "metamorphic",
+  "source": "dimensionless ratio in docstring formula; unit change S,O -> cS,cO",
+  "status": "fail",
+  "detail": "np.float64(0.0008921967732311632) != np.float64(0.2573106679640806) (rtol=1e-08) c=0.001",
+  "seconds": 0.73
+ },
+ {
+  "name": "me::shift_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "mae::shift_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "mse::shift_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "rmse::shift_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "ed::shift_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "mde::shift_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "mdae::shift_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.3
+ },
+ {
+  "name": "mdse::shift_mdse",
+  "target": "HydroErr.HydroErr:mdse",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "nse::shift_nse",
+  "target": "HydroErr.HydroErr:nse",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.16
+ },
+ {
+  "name": "nse_mod::shift_nse_mod",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "d::shift_d",
+  "target": "HydroErr.HydroErr:d",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "d1::shift_d1",
+  "target": "HydroErr.HydroErr:d1",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "dmod::shift_dmod",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "dr::shift_dr",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "lm_index::shift_lm_index",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.23
+ },
+ {
+  "name": "pearson_r::shift_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "r_squared::shift_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "spearman_r::shift_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "fail",
+  "detail": "np.float64(0.25) != np.float64(-0.3952847075210474) (rtol=1e-06) c=1.0",
+  "seconds": 2.26
+ },
+ {
+  "name": "sc::shift_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(1.4901161193847656e-08) (rtol=1e-06) c=1.0",
+  "seconds": 0.63
+ },
+ {
+  "name": "sga::shift_sga",
+  "target": "HydroErr.HydroErr:sga",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "fail",
+  "detail": "np.float64(nan) != np.float64(1.4901161193847656e-08) (rtol=1e-06) c=273.15",
+  "seconds": 1.85
+ },
+ {
+  "name": "irmse::shift_irmse",
+  "target": "HydroErr.HydroErr:irmse",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "mase::shift_mase",
+  "target": "HydroErr.HydroErr:mase",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.14
+ },
+ {
+  "name": "nrmse_range::shift_nrmse_range",
+  "target": "HydroErr.HydroErr:nrmse_range",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "nrmse_iqr::shift_nrmse_iqr",
+  "target": "HydroErr.HydroErr:nrmse_iqr",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.27
+ },
+ {
+  "name": "watt_m::shift_watt_m",
+  "target": "HydroErr.HydroErr:watt_m",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "mb_r::shift_mb_r",
+  "target": "HydroErr.HydroErr:mb_r",
+  "kind": "metamorphic",
+  "source": "docstring formula uses only differences S_i-O_i and deviations from means: offset S,O -> S+c,O+c",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.15
+ },
+ {
+  "name": "mae::swap_mae",
+  "target": "HydroErr.HydroErr:mae",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "mse::swap_mse",
+  "target": "HydroErr.HydroErr:mse",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.4
+ },
+ {
+  "name": "rmse::swap_rmse",
+  "target": "HydroErr.HydroErr:rmse",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "ed::swap_ed",
+  "target": "HydroErr.HydroErr:ed",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "mdae::swap_mdae",
+  "target": "HydroErr.HydroErr:mdae",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "pearson_r::swap_pearson_r",
+  "target": "HydroErr.HydroErr:pearson_r",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.17
+ },
+ {
+  "name": "r_squared::swap_r_squared",
+  "target": "HydroErr.HydroErr:r_squared",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "spearman_r::swap_spearman_r",
+  "target": "HydroErr.HydroErr:spearman_r",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "smape1::swap_smape1",
+  "target": "HydroErr.HydroErr:smape1",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.18
+ },
+ {
+  "name": "smape2::swap_smape2",
+  "target": "HydroErr.HydroErr:smape2",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.35
+ },
+ {
+  "name": "sa::swap_sa",
+  "target": "HydroErr.HydroErr:sa",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "sc::swap_sc",
+  "target": "HydroErr.HydroErr:sc",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "me::swap_me",
+  "target": "HydroErr.HydroErr:me",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "mde::swap_mde",
+  "target": "HydroErr.HydroErr:mde",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "mle::swap_mle",
+  "target": "HydroErr.HydroErr:mle",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "male::swap_male",
+  "target": "HydroErr.HydroErr:male",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.2
+ },
+ {
+  "name": "msle::swap_msle",
+  "target": "HydroErr.HydroErr:msle",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "h10_mhe::swap_h10_mhe",
+  "target": "HydroErr.HydroErr:h10_mhe",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.33
+ },
+ {
+  "name": "h10_mahe::swap_h10_mahe",
+  "target": "HydroErr.HydroErr:h10_mahe",
+  "kind": "metamorphic",
+  "source": "docstring formula is (anti)symmetric in S and O",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.19
+ },
+ {
+  "name": "dmod::dmod_j1_is_d1",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "identity",
+  "source": "docstring Notes: 'When j=1, this metric is the same as d1'",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.13
+ },
+ {
+  "name": "nse_mod::nse_mod_j2_is_nse",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "identity",
+  "source": "docstring formula: j=2 reduces NSE_mod to NSE",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "d1_p::d1_p_default_is_mean",
+  "target": "HydroErr.HydroErr:d1_p",
+  "kind": "identity",
+  "source": "parameter docs: obs_bar_p=None uses the mean of the observed array",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ },
+ {
+  "name": "lm_index::lm_default_is_mean",
+  "target": "HydroErr.HydroErr:lm_index",
+  "kind": "identity",
+  "source": "parameter docs: obs_bar_p=None uses the mean of the observed array",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.11
+ },
+ {
+  "name": "kge_2009::kge2009_formula",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "differential",
+  "source": "Gupta et al. 2009 eq. 9 with s=(1,1,1); r Pearson, alpha=sd_s/sd_o, beta=mu_s/mu_o",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "kge_2012::kge2012_formula",
+  "target": "HydroErr.HydroErr:kge_2012",
+  "kind": "differential",
+  "source": "Kling et al. 2012 with s=(1,1,1); gamma=CV_s/CV_o",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.29
+ },
+ {
+  "name": "kge_2009::kge2009_components",
+  "target": "HydroErr.HydroErr:kge_2009",
+  "kind": "identity",
+  "source": "return_all docs: components are (r, alpha, beta); KGE=1-ED of them",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "dr::dr_formula",
+  "target": "HydroErr.HydroErr:dr",
+  "kind": "differential",
+  "source": "Willmott et al. 2012 (piecewise formula in docstring)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.32
+ },
+ {
+  "name": "dmod::dmod_formula",
+  "target": "HydroErr.HydroErr:dmod",
+  "kind": "differential",
+  "source": "HydroErr docstring formula with j in {1,2,3}",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.22
+ },
+ {
+  "name": "nse_mod::nse_mod_formula",
+  "target": "HydroErr.HydroErr:nse_mod",
+  "kind": "differential",
+  "source": "HydroErr docstring formula with j in {1,2,3}",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.21
+ },
+ {
+  "name": "mase::mase_formula",
+  "target": "HydroErr.HydroErr:mase",
+  "kind": "differential",
+  "source": "Hyndman & Koehler 2006 eq. for m=1 (in-sample naive forecast scaling)",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.24
+ },
+ {
+  "name": "h6_mhe::h6_k1_is_h3",
+  "target": "HydroErr.HydroErr:h6_mhe",
+  "kind": "identity",
+  "source": "H6 docstring: k=1 is the arithmetic-mean denominator, i.e. H3",
+  "status": "pass",
+  "detail": "",
+  "seconds": 0.12
+ }
+]

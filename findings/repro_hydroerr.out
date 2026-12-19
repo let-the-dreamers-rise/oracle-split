@@ -1,0 +1,17 @@
+DIFF mapd (percent, per docstring)          documented=np.float64(22.22222222222222) HydroErr=np.float64(0.2222222222222222)
+DIFF male m3/s                              documented=np.float64(0.3054302439580517) HydroErr=np.float64(0.1959288883007064)
+DIFF male same data in L/s (x1000)          documented=np.float64(0.3054302439580517) HydroErr=np.float64(0.30524703927672725)
+DIFF mle                                    documented=np.float64(0.15666787641524518) HydroErr=np.float64(0.07438118377140328)
+DIFF msle                                   documented=np.float64(0.17674868613710626) HydroErr=np.float64(0.06588103465497892)
+DIFF h10_mhe                                documented=np.float64(0.15666787641524518) HydroErr=np.float64(0.07438118377140328)
+DIFF mean_var                               documented=np.float64(0.37006291445191236) HydroErr=np.float64(0.06034847415574366)
+DIFF h7_mhe                                 documented=np.float64(0.0)          HydroErr=np.float64(0.3333333333333333)
+DIFF h8_mhe                                 documented=np.float64(0.0)          HydroErr=np.float64(0.08333333333333333)
+DIFF acc(x, x)                              documented=1.0                      HydroErr=np.float64(0.8000000000000002)
+/tmp/work/targets/HydroErr/src/HydroErr/HydroErr.py:3967: RuntimeWarning: invalid value encountered in arccos
+  return np.arccos(a / e)
+DIFF sc(y, y) is NaN for 486/2000 random positive series (documented: 0 = perfect match)
+DIFF mb_r lower bound (doc: >= 0)           documented=0.0                      HydroErr=np.float64(-0.33333333333333326)
+
+The project's own tests (tests/test_hydroerr.py) assert the HydroErr values above as expected values,
+e.g. test_mapd expects 0.09999999999999998 and test_acc expects 0.8013292814504837.
