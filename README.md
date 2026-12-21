@@ -32,6 +32,10 @@ code and the tests, this circle gets faster.
   same task from the docs only pinned 0 and flagged all 15, on both models tried. One run each.
   Details and limits are in `findings/pilot-2026-12-19/`.
 
+- **Second package (21 Dec 2026):** docs-only checks on `spotpy.objectivefunctions` 1.6.7 flagged 3
+  of 17 checkable functions (`pbias`, `volume_error`, `lognashsutcliffe`). All 3 were confirmed
+  against the source, with no false alarms. See `findings/spotpy-2026-12-21/`.
+
 The HydroErr and pingouin oracles were written by an AI model (Claude) from the spec packs.
 Triage was AI-assisted. Every reported finding has a runnable reproduction
 (`findings/repro_hydroerr.py`) that prints the documented value next to the library's value.
