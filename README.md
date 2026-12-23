@@ -40,6 +40,26 @@ The HydroErr and pingouin oracles were written by an AI model (Claude) from the 
 Triage was AI-assisted. Every reported finding has a runnable reproduction
 (`findings/repro_hydroerr.py`) that prints the documented value next to the library's value.
 
+## Related work (checked 24 Dec 2026)
+
+Testing code against its documentation is not our idea. The closest tools:
+
+- [CASCADE](https://github.com/TobiasKiecker/CASCADE) (arXiv 2604.19400) writes tests from
+  documentation and cross-checks them with code regenerated from the documentation. The public code
+  handles Java. If you work in Java, use it.
+- [DocPrism](https://github.com/SnowPhoebe/DocPrism) (arXiv 2511.00215) and MPDetector
+  (arXiv 2411.11410) compare Python code with its documentation. DocPrism does not run the code, and
+  MPDetector covers parameter constraints.
+- [scikit-verify](https://github.com/aadya940/scikit-verify) proves that a NumPy function computes a
+  formula you state.
+- Hypothesis's [`/hypothesis` agent command](https://hypothesis.works/articles/claude-code-plugin/)
+  writes property-based tests after reading the code.
+- [Climate Errata](https://climateerrata.org) is a public register of AI-assisted checks of climate
+  papers, data and code.
+
+What `oracle-split` adds is a recorded non-code source for every expected value, and a comparison
+with the tests a Python research package already has.
+
 ## Use
 
 ```bash
