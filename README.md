@@ -69,4 +69,11 @@ oracle-split run examples/hydroerr --md report.md
 oracle-split mutate --target HydroErr.HydroErr:nse --oracles examples/hydroerr --tests path/to/tests
 ```
 
+### With an AI coding agent
+
+[`skills/docs-only-tests/SKILL.md`](skills/docs-only-tests/SKILL.md) gives the same method as
+instructions for an agent. Copy the folder into your project's skills folder, or paste the text into
+your `AGENTS.md`. It has not been tested as a packaged skill yet; the pilots used the same rules
+as plain prompts.
+
 Licence: Apache-2.0.
