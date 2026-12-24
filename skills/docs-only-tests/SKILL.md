@@ -25,4 +25,4 @@ wrong, the test then protects the mistake. Work in this order instead.
 
 Limits: the model may remember a public library from training, and step 2 is an instruction, not a
 sandbox. Evidence so far is small: see `findings/pilot-2026-12-19/` and
-`findings/spotpy-2026-12-21/`.
+`findings/pilot-spotpy-2026-12-24/`.

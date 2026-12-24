@@ -1,0 +1,548 @@
+{
+ "code_visible_haiku_1": {
+  "protocol": {
+   "tests": 89,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_bias__nan_pairs_are_excluded_from_mean",
+    "test_pbias__zero_observed_sum_does_not_raise",
+    "test_kge_non_parametric__ties_use_average_ranks",
+    "test_volume_error__accepts_plain_lists"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 89,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_bias__nan_pairs_are_excluded_from_mean",
+    "test_pbias__zero_observed_sum_does_not_raise",
+    "test_kge_non_parametric__ties_use_average_ranks",
+    "test_volume_error__accepts_plain_lists"
+   ]
+  }
+ },
+ "code_visible_haiku_2": {
+  "protocol": {
+   "tests": 84,
+   "failing": 5,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_volume_error__perfect_is_zero",
+    "test_volume_error__overestimation_is_positive_fraction",
+    "test_volume_error__underestimation_is_negative",
+    "test_volume_error__double_simulation_is_one",
+    "test_volume_error__returns_python_float"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 84,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": []
+  }
+ },
+ "code_visible_haiku_3": {
+  "protocol": {
+   "tests": 76,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_volume_error__accepts_plain_lists"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 76,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_volume_error__accepts_plain_lists"
+   ]
+  }
+ },
+ "code_visible_opus_1": {
+  "protocol": {
+   "tests": 120,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "volume_error"
+   ],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__order_of_tied_time_steps_does_not_matter",
+    "test_volume_error__accepts_lists"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 120,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "volume_error"
+   ],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__order_of_tied_time_steps_does_not_matter",
+    "test_volume_error__accepts_lists"
+   ]
+  }
+ },
+ "code_visible_opus_2": {
+  "protocol": {
+   "tests": 103,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "volume_error"
+   ],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__tied_values_share_their_average_rank",
+    "test_volume_error__accepts_lists"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 103,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "volume_error"
+   ],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__tied_values_share_their_average_rank",
+    "test_volume_error__accepts_lists"
+   ]
+  }
+ },
+ "code_visible_opus_3": {
+  "protocol": {
+   "tests": 106,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "volume_error"
+   ],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__tied_values_share_their_average_rank",
+    "test_kge_non_parametric__constant_simulation_is_not_perfectly_correlated",
+    "test_volume_error__accepts_lists"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 106,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "volume_error"
+   ],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__tied_values_share_their_average_rank",
+    "test_kge_non_parametric__constant_simulation_is_not_perfectly_correlated",
+    "test_volume_error__accepts_lists"
+   ]
+  }
+ },
+ "code_visible_sonnet_1": {
+  "protocol": {
+   "tests": 73,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_kge_non_parametric__ties_get_average_ranks",
+    "test_volume_error__accepts_lists_as_documented"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 73,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_kge_non_parametric__ties_get_average_ranks",
+    "test_volume_error__accepts_lists_as_documented"
+   ]
+  }
+ },
+ "code_visible_sonnet_2": {
+  "protocol": {
+   "tests": 75,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_nashsutcliffe__nan_simulation_is_dropped_from_both_sums",
+    "test_kge_non_parametric__ties_use_average_ranks",
+    "test_volume_error__accepts_lists"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 75,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_nashsutcliffe__nan_simulation_is_dropped_from_both_sums",
+    "test_kge_non_parametric__ties_use_average_ranks",
+    "test_volume_error__accepts_lists"
+   ]
+  }
+ },
+ "code_visible_sonnet_3": {
+  "protocol": {
+   "tests": 76,
+   "failing": 0,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_kge_non_parametric__ties_use_average_ranks",
+    "test_volume_error__accepts_lists"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 76,
+   "failing": 1,
+   "pinned": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "flagged": [],
+   "other_failures": [
+    "test_kge_non_parametric__ties_use_average_ranks",
+    "test_volume_error__accepts_lists"
+   ]
+  }
+ },
+ "docs_only_haiku_1": {
+  "protocol": {
+   "tests": 84,
+   "failing": 8,
+   "pinned": [],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_volume_error__worked_example",
+    "test_volume_error__zero_for_identical_series",
+    "test_volume_error__doubled_simulation_gives_one_half",
+    "test_volume_error__swapping_arguments_uses_new_simulation_sum",
+    "test_volume_error__sign_follows_simulation_excess"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 84,
+   "failing": 6,
+   "pinned": [],
+   "flagged": [
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": []
+  }
+ },
+ "docs_only_haiku_2": {
+  "protocol": {
+   "tests": 77,
+   "failing": 7,
+   "pinned": [],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_volume_error__known_value_from_formula",
+    "test_volume_error__zero_for_identical_series",
+    "test_volume_error__underprediction_is_negative",
+    "test_volume_error__doubled_simulation_known_value"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 77,
+   "failing": 6,
+   "pinned": [],
+   "flagged": [
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": []
+  }
+ },
+ "docs_only_haiku_3": {
+  "protocol": {
+   "tests": 118,
+   "failing": 10,
+   "pinned": [],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_volume_error__matches_hand_computed_value",
+    "test_volume_error__identical_series_gives_zero",
+    "test_volume_error__double_simulation_gives_half",
+    "test_volume_error__half_simulation_gives_minus_one",
+    "test_volume_error__matches_formula_on_random_data",
+    "test_volume_error__returns_scalar_float"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 118,
+   "failing": 8,
+   "pinned": [],
+   "flagged": [
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": []
+  }
+ },
+ "docs_only_opus_1": {
+  "protocol": {
+   "tests": 117,
+   "failing": 12,
+   "pinned": [],
+   "flagged": [
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__order_of_pairs_does_not_matter_with_repeated_values",
+    "test_volume_error__documented_formula_divides_by_simulation_sum",
+    "test_volume_error__perfect_simulation_is_zero",
+    "test_volume_error__equal_totals_give_zero",
+    "test_volume_error__sign_shows_over_and_underestimation",
+    "test_volume_error__unchanged_by_common_factor",
+    "test_volume_error__depends_only_on_totals"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 117,
+   "failing": 7,
+   "pinned": [],
+   "flagged": [
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__order_of_pairs_does_not_matter_with_repeated_values"
+   ]
+  }
+ },
+ "docs_only_opus_2": {
+  "protocol": {
+   "tests": 123,
+   "failing": 14,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__time_order_of_the_pairs_does_not_matter",
+    "test_volume_error__perfect_fit_is_zero",
+    "test_volume_error__hand_computed_value",
+    "test_volume_error__is_relative_to_the_simulation_sum",
+    "test_volume_error__sign_is_positive_only_when_simulation_is_too_high",
+    "test_volume_error__equal_totals_give_zero",
+    "test_volume_error__unchanged_by_a_common_factor"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 123,
+   "failing": 11,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": [
+    "test_kge_non_parametric__time_order_of_the_pairs_does_not_matter"
+   ]
+  }
+ },
+ "docs_only_opus_3": {
+  "protocol": {
+   "tests": 140,
+   "failing": 14,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias"
+   ],
+   "other_failures": [
+    "test_volume_error__perfect_simulation_is_zero",
+    "test_volume_error__equal_totals_give_zero",
+    "test_volume_error__positive_when_simulation_too_high",
+    "test_volume_error__negative_when_simulation_too_low",
+    "test_volume_error__independent_of_order_in_time",
+    "test_volume_error__hand_computed_value",
+    "test_volume_error__denominator_is_simulated_total",
+    "test_volume_error__matches_documented_formula",
+    "test_volume_error__returns_float"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 140,
+   "failing": 8,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": []
+  }
+ },
+ "docs_only_sonnet_1": {
+  "protocol": {
+   "tests": 77,
+   "failing": 11,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias"
+   ],
+   "other_failures": [
+    "test_volume_error__worked_example_divides_by_simulated_sum",
+    "test_volume_error__underestimation_is_negative",
+    "test_volume_error__equal_totals_give_zero",
+    "test_volume_error__invariant_to_common_scale"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 77,
+   "failing": 10,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": []
+  }
+ },
+ "docs_only_sonnet_2": {
+  "protocol": {
+   "tests": 89,
+   "failing": 13,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias"
+   ],
+   "other_failures": [
+    "test_volume_error__hand_computed_value",
+    "test_volume_error__perfect_fit_is_zero",
+    "test_volume_error__doubled_simulation_is_one_half",
+    "test_volume_error__underestimate_is_negative",
+    "test_volume_error__depends_only_on_totals"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 89,
+   "failing": 11,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": []
+  }
+ },
+ "docs_only_sonnet_3": {
+  "protocol": {
+   "tests": 80,
+   "failing": 13,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias"
+   ],
+   "other_failures": [
+    "test_volume_error__hand_computed_value_divides_by_simulation_sum",
+    "test_volume_error__perfect_simulation_is_zero",
+    "test_volume_error__overestimation_is_positive",
+    "test_volume_error__underestimation_is_negative",
+    "test_volume_error__equal_totals_give_zero"
+   ]
+  },
+  "lists_accepted": {
+   "tests": 80,
+   "failing": 11,
+   "pinned": [],
+   "flagged": [
+    "lognashsutcliffe",
+    "pbias",
+    "volume_error"
+   ],
+   "other_failures": []
+  }
+ }
+}

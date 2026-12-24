@@ -1,26 +1,21 @@
 """pytest plugin: with DOCFIX=1, replace the 3 doc-contradicting spotpy functions with their documented formulas.
 
-Only the formula changes. Type handling and the length check stay as in spotpy 1.6.7.
+Only the formula line changes. It is edited in the source of spotpy 1.6.7, so type handling, the length check
+and the logged warnings stay the same. (The first version of this file, pushed with the protocol, retyped the
+functions and lost the logged warning. That made tests of the warning look "pinned". Fixed before reporting.)
 """
-import os, numpy as np
+import inspect, os
 import spotpy.objectivefunctions as of
 
-def pbias(evaluation, simulation):
-    if len(evaluation) != len(simulation): return np.nan
-    sim, obs = np.array(simulation), np.array(evaluation)
-    return 100 * (float(np.nansum(obs - sim)) / float(np.nansum(obs)))
-
-def lognashsutcliffe(evaluation, simulation, epsilon=0):
-    if len(evaluation) != len(simulation): return np.nan
-    s, e = np.array(simulation) + epsilon, np.array(evaluation) + epsilon
-    return float(1 - sum((np.log(s) - np.log(e)) ** 2) / sum((np.log(e) - np.log(np.mean(e))) ** 2))
-
-def volume_error(evaluation, simulation):
-    if len(evaluation) != len(simulation): return np.nan
-    return float(np.sum(simulation - evaluation) / np.sum(simulation))
-
+EDITS = {
+    "pbias": ("np.nansum(sim - obs)", "np.nansum(obs - sim)"),
+    "lognashsutcliffe": ("np.mean(np.log(e))", "np.log(np.mean(e))"),
+    "volume_error": ("/ np.sum(evaluation)", "/ np.sum(simulation)"),
+}
 if os.environ.get("DOCFIX") == "1":
-    for f in (pbias, lognashsutcliffe, volume_error):
-        old = getattr(of, f.__name__)
-        of._all_functions[of._all_functions.index(old)] = f
-        setattr(of, f.__name__, f)
+    for name, (old, new) in EDITS.items():
+        f = getattr(of, name); src = inspect.getsource(f)
+        assert src.count(old) == 1, name
+        i = of._all_functions.index(f)
+        exec(compile(src.replace(old, new), f"<docfix {name}>", "exec"), of.__dict__)
+        of._all_functions[i] = getattr(of, name)

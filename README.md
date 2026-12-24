@@ -36,6 +36,11 @@ code and the tests, this circle gets faster.
   of 17 checkable functions (`pbias`, `volume_error`, `lognashsutcliffe`). All 3 were confirmed
   against the source, with no false alarms. See `findings/spotpy-2026-12-21/`.
 
+- **Second pilot (24 Dec 2026):** the same comparison on spotpy, 18 sessions, protocol pushed first. Three
+  functions disagree with their docs. Sessions that saw the code pinned them in 24 of 27 cases, and
+  docs-only sessions in 0 of 27. Limits and two protocol changes are in
+  `findings/pilot-spotpy-2026-12-24/`.
+
 The HydroErr and pingouin oracles were written by an AI model (Claude) from the spec packs.
 Triage was AI-assisted. Every reported finding has a runnable reproduction
 (`findings/repro_hydroerr.py`) that prints the documented value next to the library's value.
