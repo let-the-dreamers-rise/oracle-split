@@ -5,6 +5,10 @@ description: Write tests for a documented Python function from its documentation
 
 # Docs-only tests
 
+**Try the rule in [`AGENTS-snippet.md`](../../AGENTS-snippet.md) first.** It is one paragraph, it lets the AI see the code, and it
+worked about as well (2 of 162 locked in, against 0 of 162 here). Use this stricter version when you want the tests written
+without sight of the code.
+
 Tests written while reading the code tend to assert whatever the code returns. If the formula is
 wrong, the test then protects the mistake. Work in this order instead.
 
@@ -24,5 +28,4 @@ wrong, the test then protects the mistake. Work in this order instead.
    that is not documented.
 
 Limits: the model may remember a public library from training, and step 2 is an instruction, not a
-sandbox. Evidence so far is small: see `findings/pilot-2026-12-19/` and
-`findings/pilot-spotpy-2026-12-24/`.
+sandbox. Evidence so far is small: see `findings/three-way-2026-12-25/`.

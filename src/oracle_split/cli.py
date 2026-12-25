@@ -3,6 +3,7 @@
   oracle-split spec  pkg.mod:func            print the spec pack (what an oracle author may read)
   oracle-split run   ORACLES...              run oracles against the installed code
   oracle-split mutate --target T --tests ... compare the project's tests and the oracles on mutants of T
+  oracle-split sources TESTS...              list tests whose hard-coded results come with no explanation
 """
 from __future__ import annotations
 
@@ -80,6 +81,7 @@ def main(argv=None):
     m = sp.add_parser("mutate"); m.add_argument("--target", required=True); m.add_argument("--oracles", nargs="+", required=True)
     m.add_argument("--tests", nargs=argparse.REMAINDER, default=[]); m.add_argument("--timeout", type=float, default=300)
     m.add_argument("--limit", type=int, default=0); m.add_argument("--out"); m.add_argument("--tmp")
+    u = sp.add_parser("sources"); u.add_argument("tests", nargs="+")
     a = ap.parse_args(argv)
     if a.cmd == "spec":
         from .spec import spec_pack, spec_json
@@ -95,6 +97,13 @@ def main(argv=None):
         sys.exit(1 if any(x["status"] in ("fail", "error") for x in res) else 0)
     elif a.cmd == "mutate":
         cmd_mutate(a)
+    elif a.cmd == "sources":
+        from .sources import scan
+        rows = scan(a.tests)
+        bad = [r for r in rows if not r[4]]
+        for path, name, line, n, _ in bad:
+            print(f"{path}:{line} {name} has {n} hard-coded result(s) and no comment or docstring")
+        print(f"{len(bad)} of {len(rows)} tests with hard-coded results do not say where they came from", file=sys.stderr)
 
 
 if __name__ == "__main__":

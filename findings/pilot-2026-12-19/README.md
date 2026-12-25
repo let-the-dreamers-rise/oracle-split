@@ -35,7 +35,9 @@ Notes:
   agreed with the code.
 - All three code-visible sessions found a real code bug that the docs-only sessions could not
   see: `util.treat_values` checks `replace_nan` where it should check `replace_inf`. The two
-  approaches complement each other.
+  approaches complement each other. **Correction, 25 Dec 2026:** docs-only sessions can find this bug, because
+  the docstrings describe `replace_inf`. All 9 HydroErr docs-only sessions in
+  `../three-way-2026-12-25/` have a test that fails because of it. These two sessions just did not test it.
 - Limits: one run per session, one package, one model family. The doc-conformant variant is our
   own reading of the docstrings. The models may remember HydroErr from training.
 

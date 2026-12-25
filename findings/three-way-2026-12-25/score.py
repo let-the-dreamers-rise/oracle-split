@@ -48,10 +48,13 @@ def score(f, pkg):
     return {"tests": len(real), "failing": sum(r == "FAILED" for r in real.values()), "xfail": sum(r == "XFAIL" for r in real.values()),
             "pinned": pin, "flagged": flag, "known_other_bug": known, "other_failures": other, "unmatched": lost}
 
-def main():
+def sessions():
     files = {s: os.path.join(HERE, "runs", s, "test_generated.py") for s in os.listdir(os.path.join(HERE, "runs"))}
     old = os.path.join(HERE, "..", "pilot-spotpy-2026-12-24", "runs")  # the spotpy sessions of 24 Dec, scored again here
     files |= {"spotpy_" + s.replace("code_visible", "code").replace("docs_only", "docs"): os.path.abspath(os.path.join(old, s, "test_generated.py")) for s in os.listdir(old)}
+    return files
+
+def main(files, out=os.path.join(HERE, "scores.json")):
     ss = sorted(files)
     with cf.ThreadPoolExecutor(4) as ex:
         res = dict(zip(ss, ex.map(lambda s: score(files[s], s.split("_")[0]) if os.path.exists(files[s]) else {"note": "no file"}, ss)))
@@ -65,11 +68,10 @@ def main():
             t = tot.setdefault(k, [0] * 6); t[0] += n; t[1] += len(r["pinned"]); t[2] += len(r["flagged"]); t[3] += len(r["other_failures"]); t[4] += r["tests"]; t[5] += len(r["known_other_bug"])
     print()
     for k, t in sorted(tot.items()): print(f"{' '.join(k):34} pinned {t[1]:3}/{t[0]:<4} flagged {t[2]:3}/{t[0]:<4} other known bug {t[5]:3}   unexplained {t[3]:2}   of {t[4]} tests")
-    out = os.path.join(HERE, "scores.json")
     if "--check" in sys.argv: assert json.load(open(out)) == res, "scores differ from scores.json"
     else: json.dump(res, open(out, "w"), indent=1)
 
 if __name__ == "__main__":
     a = [x for x in sys.argv[1:] if not x.startswith("--")]
     if a: print(json.dumps(score(os.path.abspath(a[0]), a[1]), indent=1))
-    else: main()
+    else: main(sessions())

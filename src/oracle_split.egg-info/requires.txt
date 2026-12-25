@@ -1,3 +1,0 @@
-numpy
-hypothesis>=6
-pytest>=7

@@ -1,0 +1,1386 @@
+{
+ "hydroerr_own_haiku_1": {
+  "tests": 87,
+  "failing": 0,
+  "xfail": 9,
+  "pinned": {
+   "h7_mhe": [
+    "test_h7_mhe__matches_implemented_global_min_normaliser"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__equals_mean_absolute_h"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__equals_root_mean_square_of_h"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_implemented_global_max_normaliser"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__equals_mean_absolute_h"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__equals_root_mean_square_of_h"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_implemented_log1p_difference"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__equals_mean_absolute_log1p_difference"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__equals_root_mean_square_log1p_difference"
+   ],
+   "mle": [
+    "test_mle__matches_implemented_log1p_difference"
+   ],
+   "male": [
+    "test_male__matches_implemented_mean_abs_log1p_difference"
+   ],
+   "msle": [
+    "test_msle__matches_implemented_mean_square_log1p_difference"
+   ],
+   "mapd": [
+    "test_mapd__hand_computed_value_for_constant_ratio",
+    "test_mapd__matches_docstring_example",
+    "test_mapd__scales_with_absolute_error"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_implemented_variance_of_log1p_difference",
+    "test_mean_var__symmetric_under_swap",
+    "test_mean_var__nonnegative"
+   ]
+  },
+  "flagged": {
+   "acc": [
+    "test_acc__perfect_correlation_scores_one"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__matches_documented_per_element_normaliser"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_documented_per_element_normaliser"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_documented_log_ratio"
+   ],
+   "mle": [
+    "test_mle__matches_documented_log_ratio"
+   ],
+   "male": [
+    "test_male__matches_documented_abs_log_ratio"
+   ],
+   "msle": [
+    "test_msle__matches_documented_squared_log_ratio"
+   ],
+   "mean_var": [
+    "test_mean_var__constant_ratio_gives_zero_as_documented"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__replace_inf_is_applied"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_own_haiku_2": {
+  "tests": 92,
+  "failing": 0,
+  "xfail": 10,
+  "pinned": {
+   "h7_mhe": [
+    "test_h7_mhe__known_value",
+    "test_h7_mhe__constant_ratio_gives_expected_value"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__known_value"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__known_value"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__known_value"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__known_value"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__known_value"
+   ],
+   "mean_var": [
+    "test_mean_var__swap_invariant"
+   ]
+  },
+  "flagged": {
+   "acc": [
+    "test_acc__identical_arrays_give_one"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_documented_mean_log_ratio"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_documented_mean_abs_log_ratio"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_documented_root_mean_square_log_ratio"
+   ],
+   "male": [
+    "test_male__matches_documented_mean_abs_log_ratio"
+   ],
+   "mle": [
+    "test_mle__matches_documented_mean_log_ratio"
+   ],
+   "msle": [
+    "test_msle__matches_documented_mean_squared_log_ratio"
+   ],
+   "mapd": [
+    "test_mapd__reports_percent_per_docstring"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_documented_variance_difference"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__replace_inf_substitutes_value"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_own_haiku_3": {
+  "tests": 126,
+  "failing": 0,
+  "xfail": 3,
+  "pinned": {
+   "mle": [
+    "test_mle__matches_mean_log1p_difference"
+   ],
+   "male": [
+    "test_male__matches_mean_abs_log1p_difference"
+   ],
+   "msle": [
+    "test_msle__matches_mean_squared_log1p_difference"
+   ],
+   "acc": [
+    "test_acc__matches_documented_formula_with_ddof1_std"
+   ],
+   "mapd": [
+    "test_mapd__hand_computed_value"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__hand_computed_value"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__hand_computed_value"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__hand_computed_value"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__hand_computed_value"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__hand_computed_value"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__hand_computed_value"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_mean_log1p_difference"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_mean_abs_log1p_difference"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_rms_log1p_difference"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_variance_of_log1p_difference",
+    "test_mean_var__symmetric_in_arguments",
+    "test_mean_var__constant_log_bias_gives_zero_variance"
+   ]
+  },
+  "flagged": {
+   "acc": [
+    "test_acc__perfect_match_is_one"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__replace_inf_substitutes_inf_values",
+   "test_rmse__inf_rows_removed_when_only_replace_nan_set"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_own_opus_1": {
+  "tests": 124,
+  "failing": 0,
+  "xfail": 10,
+  "pinned": {
+   "acc": [
+    "test_acc__docstring_example",
+    "test_acc__sign_flips_when_one_series_is_inverted"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__docstring_example",
+    "test_h10_mahe__averages_error_magnitudes"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__docstring_example",
+    "test_h10_mhe__averages_signed_errors",
+    "test_h10_mhe__swapping_arguments_flips_the_sign"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__docstring_example",
+    "test_h10_rmshe__root_of_mean_squared_errors"
+   ],
+   "male": [
+    "test_male__docstring_example",
+    "test_male__averages_error_magnitudes"
+   ],
+   "mapd": [
+    "test_mapd__docstring_example",
+    "test_mapd__total_error_over_total_observed",
+    "test_mapd__uses_magnitudes_of_negative_observations"
+   ],
+   "mean_var": [
+    "test_mean_var__docstring_example",
+    "test_mean_var__variance_of_observed_logs_for_constant_simulation"
+   ],
+   "mle": [
+    "test_mle__docstring_example",
+    "test_mle__averages_signed_errors",
+    "test_mle__swapping_arguments_flips_the_sign"
+   ],
+   "msle": [
+    "test_msle__docstring_example",
+    "test_msle__averages_squared_errors"
+   ]
+  },
+  "flagged": {
+   "acc": [
+    "test_acc__one_for_perfect_correlation"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__each_row_uses_its_own_minimum"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__doubling_and_halving_cancel"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__each_row_uses_its_own_minimum"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__each_row_uses_its_own_maximum"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__doubling_and_halving_cancel"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__each_row_uses_its_own_maximum"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__replace_inf_works_without_replace_nan",
+   "test_rmse__drops_inf_rows_when_only_replace_nan_is_given"
+  ],
+  "other_failures": [
+   "test_mean_var__negative_when_simulation_varies_more"
+  ],
+  "unmatched": []
+ },
+ "hydroerr_own_opus_2": {
+  "tests": 140,
+  "failing": 0,
+  "xfail": 2,
+  "pinned": {
+   "acc": [
+    "test_acc__docstring_example",
+    "test_acc__hand_computed_value",
+    "test_acc__perfect_correlation_is_n_minus_one_over_n[2]",
+    "test_acc__perfect_correlation_is_n_minus_one_over_n[5]",
+    "test_acc__perfect_correlation_is_n_minus_one_over_n[100]",
+    "test_acc__opposite_anomalies_are_negative"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__docstring_example",
+    "test_h10_mahe__hand_computed_value",
+    "test_h10_mahe__zero_values_are_finite"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__docstring_example",
+    "test_h10_mhe__hand_computed_value",
+    "test_h10_mhe__swapping_series_flips_sign"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__docstring_example",
+    "test_h10_rmshe__hand_computed_value"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__docstring_example",
+    "test_h7_mahe__divides_by_smallest_ratio_in_series"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__docstring_example",
+    "test_h7_mhe__divides_by_smallest_ratio_in_series"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__docstring_example",
+    "test_h7_rmshe__divides_by_smallest_ratio_in_series"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__docstring_example",
+    "test_h8_mahe__divides_by_largest_ratio_in_series"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__docstring_example",
+    "test_h8_mhe__divides_by_largest_ratio_in_series"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__docstring_example",
+    "test_h8_rmshe__divides_by_largest_ratio_in_series"
+   ],
+   "male": [
+    "test_male__docstring_example",
+    "test_male__hand_computed_value",
+    "test_male__zero_values_are_finite"
+   ],
+   "mapd": [
+    "test_mapd__docstring_example",
+    "test_mapd__returns_fraction_of_total_observed",
+    "test_mapd__uses_magnitude_of_negative_observations",
+    "test_mapd__tolerates_a_zero_observation"
+   ],
+   "mean_var": [
+    "test_mean_var__docstring_example",
+    "test_mean_var__hand_computed_value",
+    "test_mean_var__constant_log_offset_is_zero",
+    "test_mean_var__is_symmetric"
+   ],
+   "mle": [
+    "test_mle__docstring_example",
+    "test_mle__hand_computed_value",
+    "test_mle__swapping_series_flips_sign",
+    "test_mle__zero_values_are_finite"
+   ],
+   "msle": [
+    "test_msle__docstring_example",
+    "test_msle__hand_computed_value",
+    "test_msle__is_symmetric"
+   ]
+  },
+  "flagged": {},
+  "known_other_bug": [
+   "test_rmse__replaces_inf_without_replace_nan",
+   "test_rmse__removes_inf_rows_when_only_replace_nan_is_given"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_own_opus_3": {
+  "tests": 185,
+  "failing": 0,
+  "xfail": 2,
+  "pinned": {
+   "acc": [
+    "test_acc__matches_docstring_example",
+    "test_acc__hand_computed_value",
+    "test_acc__perfect_match_gives_n_minus_1_over_n[2]",
+    "test_acc__perfect_match_gives_n_minus_1_over_n[4]",
+    "test_acc__perfect_match_gives_n_minus_1_over_n[100]",
+    "test_acc__reversed_pattern_is_negative"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_docstring_example",
+    "test_h10_mahe__hand_computed_value_with_a_zero",
+    "test_h10_mahe__remove_neg_drops_only_negative_rows"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_docstring_example",
+    "test_h10_mhe__hand_computed_value_with_a_zero",
+    "test_h10_mhe__remove_neg_drops_only_negative_rows"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_docstring_example",
+    "test_h10_rmshe__hand_computed_value_with_a_zero",
+    "test_h10_rmshe__constant_log_error_equals_that_error",
+    "test_h10_rmshe__remove_neg_drops_only_negative_rows"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__matches_docstring_example",
+    "test_h7_mahe__scales_by_smallest_ratio_of_the_series"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__matches_docstring_example",
+    "test_h7_mhe__scales_by_smallest_ratio_of_the_series"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__matches_docstring_example",
+    "test_h7_rmshe__scales_by_smallest_ratio_of_the_series"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__matches_docstring_example",
+    "test_h8_mahe__scales_by_largest_ratio_of_the_series"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_docstring_example",
+    "test_h8_mhe__scales_by_largest_ratio_of_the_series"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__matches_docstring_example",
+    "test_h8_rmshe__scales_by_largest_ratio_of_the_series"
+   ],
+   "male": [
+    "test_male__matches_docstring_example",
+    "test_male__hand_computed_value_with_a_zero",
+    "test_male__opposite_errors_do_not_cancel",
+    "test_male__remove_neg_drops_only_negative_rows"
+   ],
+   "mapd": [
+    "test_mapd__matches_docstring_example",
+    "test_mapd__hand_computed_value_is_a_fraction",
+    "test_mapd__uses_absolute_observations",
+    "test_mapd__single_zero_observation_is_finite"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_docstring_example",
+    "test_mean_var__hand_computed_value",
+    "test_mean_var__constant_log_difference_is_zero",
+    "test_mean_var__is_symmetric",
+    "test_mean_var__equals_msle_minus_squared_mle",
+    "test_mean_var__remove_neg_drops_only_negative_rows"
+   ],
+   "mle": [
+    "test_mle__matches_docstring_example",
+    "test_mle__hand_computed_value_with_a_zero",
+    "test_mle__simulated_minus_one_is_minus_infinity",
+    "test_mle__remove_neg_drops_only_negative_rows"
+   ],
+   "msle": [
+    "test_msle__matches_docstring_example",
+    "test_msle__hand_computed_value_with_a_zero",
+    "test_msle__remove_neg_drops_only_negative_rows"
+   ]
+  },
+  "flagged": {},
+  "known_other_bug": [
+   "test_rmse__replace_inf_works_without_replace_nan",
+   "test_rmse__replace_nan_alone_still_drops_inf_rows"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_own_sonnet_1": {
+  "tests": 123,
+  "failing": 0,
+  "xfail": 1,
+  "pinned": {
+   "acc": [
+    "test_acc__known_value",
+    "test_acc__identical_series",
+    "test_acc__drops_nan_row",
+    "test_acc__drops_negative_and_zero_rows_when_asked"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__known_value",
+    "test_h7_mhe__drops_nan_row",
+    "test_h7_mhe__drops_negative_and_zero_rows_when_asked"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__known_value",
+    "test_h7_mahe__drops_nan_row",
+    "test_h7_mahe__drops_negative_and_zero_rows_when_asked"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__known_value",
+    "test_h7_rmshe__drops_nan_row",
+    "test_h7_rmshe__drops_negative_and_zero_rows_when_asked"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__known_value",
+    "test_h8_mhe__drops_nan_row",
+    "test_h8_mhe__drops_negative_and_zero_rows_when_asked",
+    "test_h8_mhe__uniform_underprediction"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__known_value",
+    "test_h8_mahe__drops_nan_row",
+    "test_h8_mahe__drops_negative_and_zero_rows_when_asked",
+    "test_h8_mahe__uniform_underprediction"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__known_value",
+    "test_h8_rmshe__drops_nan_row",
+    "test_h8_rmshe__drops_negative_and_zero_rows_when_asked",
+    "test_h8_rmshe__uniform_underprediction"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__known_value",
+    "test_h10_mhe__drops_nan_row",
+    "test_h10_mhe__drops_negative_and_zero_rows_when_asked",
+    "test_h10_mhe__uses_log1p_so_zeros_are_finite"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__known_value",
+    "test_h10_mahe__drops_nan_row",
+    "test_h10_mahe__drops_negative_and_zero_rows_when_asked",
+    "test_h10_mahe__errors_do_not_cancel"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__known_value",
+    "test_h10_rmshe__drops_nan_row",
+    "test_h10_rmshe__drops_negative_and_zero_rows_when_asked"
+   ],
+   "male": [
+    "test_male__known_value",
+    "test_male__drops_nan_row",
+    "test_male__drops_negative_and_zero_rows_when_asked",
+    "test_male__uses_log1p_so_zeros_are_finite"
+   ],
+   "mapd": [
+    "test_mapd__known_value",
+    "test_mapd__drops_nan_row",
+    "test_mapd__drops_negative_and_zero_rows_when_asked",
+    "test_mapd__returns_fraction_not_percent",
+    "test_mapd__uses_absolute_observed_values"
+   ],
+   "mean_var": [
+    "test_mean_var__known_value",
+    "test_mean_var__drops_nan_row",
+    "test_mean_var__drops_negative_and_zero_rows_when_asked",
+    "test_mean_var__constant_log_offset_has_no_variance",
+    "test_mean_var__is_variance_of_differences"
+   ],
+   "mle": [
+    "test_mle__known_value",
+    "test_mle__drops_nan_row",
+    "test_mle__drops_negative_and_zero_rows_when_asked"
+   ],
+   "msle": [
+    "test_msle__known_value",
+    "test_msle__drops_nan_row",
+    "test_msle__drops_negative_and_zero_rows_when_asked",
+    "test_msle__errors_are_squared"
+   ]
+  },
+  "flagged": {},
+  "known_other_bug": [
+   "test_rmse__replaces_inf_without_replace_nan"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_own_sonnet_2": {
+  "tests": 119,
+  "failing": 0,
+  "xfail": 15,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__is_one_for_a_perfect_simulation"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__matches_the_documented_formula"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__matches_the_documented_formula"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__matches_the_documented_formula"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_the_documented_formula"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__matches_the_documented_formula"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__matches_the_documented_formula"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_the_documented_formula"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_the_documented_formula"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_the_documented_formula"
+   ],
+   "mle": [
+    "test_mle__matches_the_documented_formula"
+   ],
+   "male": [
+    "test_male__matches_the_documented_formula"
+   ],
+   "msle": [
+    "test_msle__matches_the_documented_formula"
+   ],
+   "mapd": [
+    "test_mapd__is_reported_as_a_percentage"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_the_documented_formula"
+   ]
+  },
+  "known_other_bug": [],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_own_sonnet_3": {
+  "tests": 75,
+  "failing": 0,
+  "xfail": 2,
+  "pinned": {
+   "acc": [
+    "test_acc__hand_computed_value",
+    "test_acc__identical_series_gives_n_minus_1_over_n",
+    "test_acc__mirrored_series_is_negative",
+    "test_acc__drops_nan_rows_before_counting_n"
+   ],
+   "mapd": [
+    "test_mapd__hand_computed_fraction",
+    "test_mapd__negative_observations_use_absolute_sum",
+    "test_mapd__single_zero_observation_stays_finite"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__hand_computed_value",
+    "test_h7_mhe__constant_ratio"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__hand_computed_value",
+    "test_h7_mahe__opposite_errors_do_not_cancel"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__hand_computed_value",
+    "test_h7_rmshe__unchanged_by_common_scale"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__hand_computed_value"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__hand_computed_value",
+    "test_h8_mahe__opposite_errors_do_not_cancel"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__hand_computed_value",
+    "test_h8_rmshe__unchanged_by_common_scale"
+   ],
+   "mle": [
+    "test_mle__hand_computed_value",
+    "test_mle__swapping_arguments_flips_sign",
+    "test_mle__zeros_are_finite"
+   ],
+   "male": [
+    "test_male__hand_computed_value",
+    "test_male__symmetric_in_its_arguments"
+   ],
+   "msle": [
+    "test_msle__hand_computed_value",
+    "test_msle__symmetric_in_its_arguments"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__hand_computed_value"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__hand_computed_value",
+    "test_h10_mahe__symmetric_in_its_arguments",
+    "test_h10_mahe__drops_nan_rows"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__hand_computed_value"
+   ],
+   "mean_var": [
+    "test_mean_var__hand_computed_value",
+    "test_mean_var__constant_log_ratio_is_zero",
+    "test_mean_var__symmetric_in_its_arguments"
+   ]
+  },
+  "flagged": {},
+  "known_other_bug": [
+   "test_rmse__replaces_inf_when_only_replace_inf_given",
+   "test_mape__drops_inf_rows_when_only_replace_nan_given"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_haiku_1": {
+  "tests": 91,
+  "failing": 43,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "mle": [
+    "test_mle__doubling_gives_ln2",
+    "test_mle__matches_mean_log_ratio_formula",
+    "test_mle__replace_nan_uses_replacement_value",
+    "test_mle__remove_neg_drops_pairs_with_negative_values"
+   ],
+   "male": [
+    "test_male__doubling_gives_ln2",
+    "test_male__halving_gives_ln2",
+    "test_male__matches_mean_abs_log_ratio_formula",
+    "test_male__replace_nan_uses_replacement_value"
+   ],
+   "msle": [
+    "test_msle__doubling_gives_ln2_squared",
+    "test_msle__halving_equals_doubling",
+    "test_msle__matches_mean_squared_log_ratio_formula",
+    "test_msle__replace_nan_uses_replacement_value"
+   ],
+   "acc": [
+    "test_acc__perfect_positive_linear_gives_one",
+    "test_acc__perfect_negative_linear_gives_minus_one",
+    "test_acc__hand_example_gives_one_half",
+    "test_acc__equals_pearson_r_with_population_std"
+   ],
+   "mapd": [
+    "test_mapd__hand_example_gives_percent",
+    "test_mapd__ten_percent_bias_gives_ten_percent",
+    "test_mapd__remove_zero_drops_zero_observations",
+    "test_mapd__matches_formula_random"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__hand_example_gives_zero",
+    "test_h7_mhe__double_simulation_gives_one",
+    "test_h7_mhe__matches_formula_random"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__hand_example_gives_one",
+    "test_h7_mahe__matches_formula_random"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__hand_example_gives_one",
+    "test_h7_rmshe__matches_formula_random"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__hand_example_gives_zero",
+    "test_h8_mhe__matches_formula_random"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__hand_example_gives_half",
+    "test_h8_mahe__matches_formula_random"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__hand_example_gives_half",
+    "test_h8_rmshe__matches_formula_random"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__doubling_gives_ln2",
+    "test_h10_mhe__hand_example_gives_zero",
+    "test_h10_mhe__matches_formula_random"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__halving_gives_ln2",
+    "test_h10_mahe__matches_formula_random"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__doubling_gives_ln2",
+    "test_h10_rmshe__matches_formula_random"
+   ],
+   "mean_var": [
+    "test_mean_var__scaled_simulation_gives_zero",
+    "test_mean_var__constant_simulation_gives_variance_of_log_obs",
+    "test_mean_var__matches_formula_random"
+   ]
+  },
+  "known_other_bug": [],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_haiku_2": {
+  "tests": 93,
+  "failing": 32,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__matches_documented_formula",
+    "test_acc__perfect_correlation_gives_one",
+    "test_acc__negated_series_gives_minus_one"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__matches_documented_formula",
+    "test_h7_mhe__equals_h1_when_simulated_never_below_observed"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__matches_documented_formula"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__matches_documented_formula"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_documented_formula",
+    "test_h8_mhe__equals_h1_when_simulated_never_above_observed"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__matches_documented_formula",
+    "test_h8_mahe__bounded_by_one_for_positive_data"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__matches_documented_formula",
+    "test_h8_rmshe__bounded_by_one_for_positive_data"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_documented_formula",
+    "test_h10_mhe__scaling_both_series_leaves_value_unchanged"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_documented_formula",
+    "test_h10_mahe__scaling_both_series_leaves_value_unchanged"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_documented_formula",
+    "test_h10_rmshe__scaling_both_series_leaves_value_unchanged"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_documented_formula",
+    "test_mean_var__constant_simulated_gives_variance_of_log_observed",
+    "test_mean_var__scaling_both_series_leaves_value_unchanged",
+    "test_mean_var__swapping_arguments_negates"
+   ],
+   "mle": [
+    "test_mle__matches_documented_formula",
+    "test_mle__scaling_both_series_leaves_value_unchanged"
+   ],
+   "male": [
+    "test_male__matches_documented_formula",
+    "test_male__scaling_both_series_leaves_value_unchanged"
+   ],
+   "msle": [
+    "test_msle__matches_documented_formula",
+    "test_msle__scaling_both_series_leaves_value_unchanged"
+   ],
+   "mapd": [
+    "test_mapd__matches_documented_formula",
+    "test_mapd__doubling_simulated_gives_one_hundred_percent"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__replace_inf_replaces_infinite_values"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_haiku_3": {
+  "tests": 83,
+  "failing": 28,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__hand_computed_value",
+    "test_acc__perfect_positive_correlation_is_one"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__hand_computed_value",
+    "test_h10_mhe__remove_zero_drops_pair"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__hand_computed_value",
+    "test_h10_mahe__nan_pair_removed"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__hand_computed_value"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__hand_computed_value",
+    "test_h7_mhe__nan_pair_removed"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__hand_computed_value",
+    "test_h7_mahe__remove_neg_drops_pair"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__hand_computed_value",
+    "test_h7_rmshe__nan_pair_removed"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__hand_computed_value"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__hand_computed_value"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__hand_computed_value"
+   ],
+   "male": [
+    "test_male__hand_computed_value",
+    "test_male__remove_neg_drops_pair"
+   ],
+   "mle": [
+    "test_mle__hand_computed_value",
+    "test_mle__constant_ratio_gives_log_of_ratio",
+    "test_mle__remove_zero_drops_pair"
+   ],
+   "msle": [
+    "test_msle__hand_computed_value",
+    "test_msle__constant_ratio_gives_squared_log_ratio",
+    "test_msle__nan_pair_removed"
+   ],
+   "mapd": [
+    "test_mapd__hand_computed_value"
+   ],
+   "mean_var": [
+    "test_mean_var__hand_computed_value_population_variance",
+    "test_mean_var__scaled_sim_gives_zero",
+    "test_mean_var__swapping_arguments_flips_sign"
+   ]
+  },
+  "known_other_bug": [],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_opus_1": {
+  "tests": 107,
+  "failing": 19,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__matches_documented_formula",
+    "test_acc__perfect_correlation_is_one"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_documented_formula"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_documented_formula"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_documented_formula"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__matches_documented_formula"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__matches_documented_formula"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__matches_documented_formula"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__matches_documented_formula"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_documented_formula"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__matches_documented_formula"
+   ],
+   "male": [
+    "test_male__matches_documented_formula"
+   ],
+   "mapd": [
+    "test_mapd__is_expressed_in_percent"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_documented_formula",
+    "test_mean_var__negative_when_simulation_is_more_variable"
+   ],
+   "mle": [
+    "test_mle__matches_documented_formula"
+   ],
+   "msle": [
+    "test_msle__matches_documented_formula"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__replace_inf_works_without_replace_nan",
+   "test_rmse__inf_rows_are_removed_when_only_replace_nan_is_given"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_opus_2": {
+  "tests": 111,
+  "failing": 38,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__perfect_correlation_is_one",
+    "test_acc__perfect_negative_correlation_is_minus_one"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__hand_computed_value",
+    "test_h7_mhe__overestimate_divides_by_observed",
+    "test_h7_mhe__swapping_arguments_flips_sign"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__hand_computed_value",
+    "test_h7_mahe__constant_overestimate",
+    "test_h7_mahe__symmetric_in_arguments"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__hand_computed_value",
+    "test_h7_rmshe__symmetric_in_arguments"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__hand_computed_value",
+    "test_h8_mhe__underestimate_divides_by_observed",
+    "test_h8_mhe__swapping_arguments_flips_sign"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__hand_computed_value",
+    "test_h8_mahe__symmetric_in_arguments"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__hand_computed_value",
+    "test_h8_rmshe__constant_underestimate",
+    "test_h8_rmshe__symmetric_in_arguments"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__hand_computed_value",
+    "test_h10_mhe__constant_ratio_gives_log_of_ratio"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__hand_computed_value",
+    "test_h10_mahe__unchanged_by_common_scale"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__hand_computed_value",
+    "test_h10_rmshe__constant_ratio_gives_log_of_ratio"
+   ],
+   "mle": [
+    "test_mle__hand_computed_value",
+    "test_mle__constant_ratio_gives_log_of_ratio"
+   ],
+   "male": [
+    "test_male__hand_computed_value",
+    "test_male__opposite_log_errors_do_not_cancel"
+   ],
+   "msle": [
+    "test_msle__hand_computed_value",
+    "test_msle__constant_ratio_gives_squared_log_of_ratio"
+   ],
+   "mapd": [
+    "test_mapd__hand_computed_value_in_percent"
+   ],
+   "mean_var": [
+    "test_mean_var__hand_computed_value",
+    "test_mean_var__negative_when_simulated_varies_more",
+    "test_mean_var__same_values_in_other_order_give_zero",
+    "test_mean_var__constant_ratio_gives_zero",
+    "test_mean_var__swapping_arguments_flips_sign"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__replace_inf_substitutes_value",
+   "test_rmse__inf_row_removed_when_only_replace_nan_is_given"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_opus_3": {
+  "tests": 92,
+  "failing": 35,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__is_one_for_perfect_positive_correlation",
+    "test_acc__is_minus_one_for_perfect_negative_correlation",
+    "test_acc__matches_hand_calculation"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__matches_hand_calculation",
+    "test_h7_mhe__changes_sign_when_arrays_are_swapped",
+    "test_h7_mhe__equal_over_and_under_factors_cancel"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__matches_hand_calculation",
+    "test_h7_mahe__single_overestimate_divides_by_the_observed_value",
+    "test_h7_mahe__is_symmetric_in_its_arguments"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__matches_hand_calculation"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_hand_calculation",
+    "test_h8_mhe__changes_sign_when_arrays_are_swapped",
+    "test_h8_mhe__equal_over_and_under_factors_cancel"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__matches_hand_calculation",
+    "test_h8_mahe__single_underestimate_divides_by_the_observed_value",
+    "test_h8_mahe__stays_below_one_for_positive_data"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__matches_hand_calculation"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_hand_calculation",
+    "test_h10_mhe__is_unchanged_by_a_common_scale_factor"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_hand_calculation"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_hand_calculation"
+   ],
+   "male": [
+    "test_male__matches_hand_calculation",
+    "test_male__constant_factor_gives_log_of_the_factor"
+   ],
+   "mapd": [
+    "test_mapd__is_expressed_as_a_percentage"
+   ],
+   "mean_var": [
+    "test_mean_var__is_the_log_variance_of_the_observations_when_sim_is_constant",
+    "test_mean_var__compares_log_variances_of_powers",
+    "test_mean_var__is_zero_when_sim_is_a_multiple_of_obs",
+    "test_mean_var__changes_sign_when_arrays_are_swapped"
+   ],
+   "mle": [
+    "test_mle__matches_hand_calculation",
+    "test_mle__constant_factor_gives_log_of_the_factor",
+    "test_mle__reciprocal_ratios_cancel"
+   ],
+   "msle": [
+    "test_msle__matches_hand_calculation",
+    "test_msle__constant_factor_gives_squared_log_of_the_factor"
+   ]
+  },
+  "known_other_bug": [
+   "test_mape__inf_rows_are_dropped_when_only_replace_nan_is_given",
+   "test_rmse__replace_inf_substitutes_the_given_value"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_sonnet_1": {
+  "tests": 65,
+  "failing": 31,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__matches_formula",
+    "test_acc__perfect_positive_correlation_is_one",
+    "test_acc__perfect_negative_correlation_is_minus_one"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__matches_formula",
+    "test_h7_mhe__swapping_arguments_negates"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__matches_formula",
+    "test_h7_mahe__symmetric_in_arguments"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__matches_formula",
+    "test_h7_rmshe__symmetric_in_arguments"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__matches_formula",
+    "test_h8_mhe__swapping_arguments_negates"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__matches_formula",
+    "test_h8_mahe__symmetric_in_arguments"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__matches_formula",
+    "test_h8_rmshe__symmetric_in_arguments"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__matches_formula",
+    "test_h10_mhe__scale_invariant"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__matches_formula"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__matches_formula",
+    "test_h10_rmshe__constant_ratio"
+   ],
+   "mle": [
+    "test_mle__matches_formula",
+    "test_mle__constant_ratio"
+   ],
+   "male": [
+    "test_male__matches_formula",
+    "test_male__over_and_under_prediction_count_equally"
+   ],
+   "msle": [
+    "test_msle__matches_formula",
+    "test_msle__constant_ratio"
+   ],
+   "mapd": [
+    "test_mapd__matches_formula",
+    "test_mapd__ten_percent_over_is_ten"
+   ],
+   "mean_var": [
+    "test_mean_var__matches_formula",
+    "test_mean_var__constant_ratio_is_zero",
+    "test_mean_var__swapping_arguments_negates"
+   ]
+  },
+  "known_other_bug": [],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_sonnet_2": {
+  "tests": 60,
+  "failing": 38,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__hand_worked_value",
+    "test_acc__perfect_correlation_is_one",
+    "test_acc__perfect_negative_correlation_is_minus_one"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__hand_worked_value",
+    "test_h7_mhe__swapping_arguments_flips_sign"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__hand_worked_value",
+    "test_h7_mahe__symmetric_in_arguments",
+    "test_h7_mahe__scale_invariant"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__hand_worked_value",
+    "test_h7_rmshe__symmetric_in_arguments"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__hand_worked_value",
+    "test_h8_mhe__swapping_arguments_flips_sign"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__hand_worked_value",
+    "test_h8_mahe__symmetric_in_arguments",
+    "test_h8_mahe__halved_simulation"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__hand_worked_value",
+    "test_h8_rmshe__scale_invariant"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__hand_worked_value",
+    "test_h10_mhe__swapping_arguments_flips_sign",
+    "test_h10_mhe__constant_factor"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__hand_worked_value",
+    "test_h10_mahe__symmetric_in_arguments"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__hand_worked_value",
+    "test_h10_rmshe__constant_factor_below_one"
+   ],
+   "male": [
+    "test_male__hand_worked_value",
+    "test_male__over_and_under_prediction_do_not_cancel",
+    "test_male__remove_zero_drops_the_pair"
+   ],
+   "mapd": [
+    "test_mapd__hand_worked_value",
+    "test_mapd__doubled_simulation_is_100_percent"
+   ],
+   "mean_var": [
+    "test_mean_var__value_follows_documented_difference_of_variances",
+    "test_mean_var__scaled_simulation_is_zero",
+    "test_mean_var__swapping_arguments_flips_sign"
+   ],
+   "mle": [
+    "test_mle__hand_worked_value",
+    "test_mle__opposite_errors_cancel",
+    "test_mle__under_prediction_is_negative"
+   ],
+   "msle": [
+    "test_msle__hand_worked_value",
+    "test_msle__symmetric_in_arguments",
+    "test_msle__nan_pair_is_removed"
+   ]
+  },
+  "known_other_bug": [],
+  "other_failures": [],
+  "unmatched": []
+ },
+ "hydroerr_ownrule_sonnet_3": {
+  "tests": 64,
+  "failing": 43,
+  "xfail": 0,
+  "pinned": {},
+  "flagged": {
+   "acc": [
+    "test_acc__worked_example",
+    "test_acc__identical_series_is_one",
+    "test_acc__mirrored_series_is_minus_one",
+    "test_acc__nan_row_is_removed"
+   ],
+   "h10_mahe": [
+    "test_h10_mahe__worked_example",
+    "test_h10_mahe__negative_pair_removed"
+   ],
+   "h10_mhe": [
+    "test_h10_mhe__worked_example",
+    "test_h10_mhe__antisymmetric_in_arguments",
+    "test_h10_mhe__nan_row_is_removed"
+   ],
+   "h10_rmshe": [
+    "test_h10_rmshe__worked_example",
+    "test_h10_rmshe__constant_ratio",
+    "test_h10_rmshe__zero_pair_removed"
+   ],
+   "h7_mahe": [
+    "test_h7_mahe__worked_example",
+    "test_h7_mahe__symmetric_in_arguments",
+    "test_h7_mahe__nan_replaced"
+   ],
+   "h7_mhe": [
+    "test_h7_mhe__worked_example",
+    "test_h7_mhe__antisymmetric_in_arguments",
+    "test_h7_mhe__negative_pair_removed"
+   ],
+   "h7_rmshe": [
+    "test_h7_rmshe__worked_example",
+    "test_h7_rmshe__symmetric_in_arguments"
+   ],
+   "h8_mahe": [
+    "test_h8_mahe__worked_example",
+    "test_h8_mahe__symmetric_in_arguments",
+    "test_h8_mahe__nan_row_is_removed"
+   ],
+   "h8_mhe": [
+    "test_h8_mhe__worked_example",
+    "test_h8_mhe__antisymmetric_in_arguments",
+    "test_h8_mhe__zero_pair_removed"
+   ],
+   "h8_rmshe": [
+    "test_h8_rmshe__worked_example",
+    "test_h8_rmshe__accepts_lists"
+   ],
+   "male": [
+    "test_male__worked_example",
+    "test_male__scale_invariant"
+   ],
+   "mapd": [
+    "test_mapd__worked_example",
+    "test_mapd__double_simulation_is_hundred_percent"
+   ],
+   "mean_var": [
+    "test_mean_var__constant_ratio_is_zero",
+    "test_mean_var__constant_simulation_gives_observed_log_variance",
+    "test_mean_var__antisymmetric_in_arguments",
+    "test_mean_var__more_variable_simulation_is_negative"
+   ],
+   "mle": [
+    "test_mle__worked_example",
+    "test_mle__constant_ratio",
+    "test_mle__negative_pair_removed"
+   ],
+   "msle": [
+    "test_msle__worked_example",
+    "test_msle__symmetric_in_arguments",
+    "test_msle__nan_row_is_removed"
+   ]
+  },
+  "known_other_bug": [
+   "test_rmse__inf_replaced"
+  ],
+  "other_failures": [],
+  "unmatched": []
+ }
+}

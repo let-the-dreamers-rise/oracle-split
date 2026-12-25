@@ -17,7 +17,30 @@ code and the tests, this circle gets faster.
 4. **Triage and compare**: `oracle-split run` reports pass and fail. `oracle-split mutate`
    compares the project's own tests with the oracles on the same mutants.
 
-## First results (14 Dec 2026, HydroErr 2.1.0 @ 5a63b43)
+## Main result (25 Dec 2026): one written rule
+
+When an AI assistant adds tests to code that disagrees with its documentation, the tests usually take the code's side, so they
+would block the fix. One paragraph in the project's instruction file stopped that in our tests.
+
+| What the AI got | Functions whose disagreement was locked in |
+|---|---|
+| HydroErr and spotpy, an ordinary request | 159 of 162 |
+| The same request plus the rule | 2 of 162 |
+| HydroErr with its own `AGENTS.md` | 105 of 135 |
+| The same file plus the rule | 0 of 135 |
+
+The rule is in [`AGENTS-snippet.md`](AGENTS-snippet.md): take each expected value from the documentation, a cited paper or an
+identity, name that source, and let the test fail if the code disagrees. Both test plans were pushed before any session ran. It
+is one model family and one field. See [`findings/three-way-2026-12-25/`](findings/three-way-2026-12-25/) and
+[`findings/agents-file-2026-12-25/`](findings/agents-file-2026-12-25/).
+
+Of the 11 pyOpenSci packages with an AI instruction file, none says where an expected value should come from
+([`findings/survey-pyopensci-2026-12-25/`](findings/survey-pyopensci-2026-12-25/)).
+
+`oracle-split sources tests/` lists tests with a hard-coded result and no comment or docstring. It finds copied numbers, not
+copied formulas.
+
+## Earlier results (14 Dec 2026, HydroErr 2.1.0 @ 5a63b43)
 
 - 552 spec-blind oracles: 514 pass, 38 fail. Triage found 7 groups of doc/code disagreements.
   They were reported upstream as
@@ -71,14 +94,14 @@ with the tests a Python research package already has.
 pip install -e .
 oracle-split spec HydroErr.HydroErr:mapd
 oracle-split run examples/hydroerr --md report.md
+oracle-split sources path/to/tests
 oracle-split mutate --target HydroErr.HydroErr:nse --oracles examples/hydroerr --tests path/to/tests
 ```
 
 ### With an AI coding agent
 
-[`skills/docs-only-tests/SKILL.md`](skills/docs-only-tests/SKILL.md) gives the same method as
-instructions for an agent. Copy the folder into your project's skills folder, or paste the text into
-your `AGENTS.md`. It has not been tested as a packaged skill yet; the pilots used the same rules
-as plain prompts.
+Start with [`AGENTS-snippet.md`](AGENTS-snippet.md). For a stricter setup,
+[`skills/docs-only-tests/SKILL.md`](skills/docs-only-tests/SKILL.md) hides the code from the session that writes the tests. In our
+comparison it was not clearly better than the rule, and it takes more steps.
 
 Licence: Apache-2.0.
