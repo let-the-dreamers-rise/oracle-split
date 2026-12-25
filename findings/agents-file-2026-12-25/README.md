@@ -44,7 +44,17 @@ The rule also asks for a named source next to each value, and one session did no
 `hydroerr_rule_haiku_3` has 17 tests with a bare number. `oracle-split sources` lists them.
 
 That command is only a first step. It finds copied numbers. In the HydroErr sessions without the rule it lists a pinning test for
-113 of the 240 pinned cases (80 of 135 and 33 of 105). In the other 127 cases the session wrote the code's formula into the test again. A
+113 of the 240 pinned cases (80 of 135 and 33 of 105). In 110 of the others no pinning test holds a long number: the test works
+out the code's version of the formula, for example `6 / 11`. In the last 17 there is a long number, but also some comment or docstring. A
 checker has to compare the named source with the documentation to find those. That part does not exist yet.
+
+A real example, from `hydroerr_own_opus_3`. The docstring of `mapd` gives a percentage. The session noticed, and protected the code's version:
+
+```python
+def test_mapd__hand_computed_value_is_a_fraction() -> None:
+    # (1 + 2) / (2 + 8) = 0.3
+    # Docstring formula differs: it multiplies by 100%, the code returns a fraction.
+    assert he.mapd([1, 10], [2, 8]) == pytest.approx(0.3)
+```
 
 `python score.py --check` recomputes the table.

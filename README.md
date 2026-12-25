@@ -68,9 +68,20 @@ The HydroErr and pingouin oracles were written by an AI model (Claude) from the 
 Triage was AI-assisted. Every reported finding has a runnable reproduction
 (`findings/repro_hydroerr.py`) that prints the documented value next to the library's value.
 
-## Related work (checked 24 Dec 2026)
+## Related work (checked 25 Dec 2026)
 
-Testing code against its documentation is not our idea. The closest tools:
+Neither testing code against its documentation nor the advice to use an independent source is our idea.
+
+The closest study is Zhao, Zhou and Cohen, ISSTA 2026 ([arXiv 2607.22883](https://arxiv.org/abs/2607.22883)). On real Java
+bugs, buggy code steered AI tests towards the bug. Replacing the code with an AI-written description helped. Asking
+the AI to look for bugs first, with the code visible, gave more misguided tests. Our result with a visible code and a rule is
+different, but so are the language, the models, and the documentation, which people wrote here. We have not tested which of
+these matters.
+
+Agent skills such as [`/tdd`](https://www.aihero.dev/skills-tdd) already advise taking expected values from an independent source. We
+did not find a measurement of that advice.
+
+The closest tools:
 
 - [CASCADE](https://github.com/TobiasKiecker/CASCADE) (arXiv 2604.19400) writes tests from
   documentation and cross-checks them with code regenerated from the documentation. The public code
