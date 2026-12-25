@@ -15,3 +15,4 @@ jobs:
       - run: python findings/pilot-2026-12-19/score.py
       - run: python findings/spotpy-2026-12-21/check.py
       - run: python findings/pilot-spotpy-2026-12-24/score.py --check
+      - run: python findings/three-way-2026-12-25/score.py --check
