@@ -31,3 +31,4 @@ jobs:
         run: FIX=0 python -m pytest -q --tb=no -p fixes test_bugs.py | tee /tmp/release.txt; grep -q "^13 failed" /tmp/release.txt
       - name: and is gone with the maintainers' fix
         run: FIX=1 python -m pytest -q -p fixes test_bugs.py
+      - run: python score.py --check

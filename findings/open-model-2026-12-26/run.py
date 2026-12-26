@@ -35,7 +35,7 @@ def ask(messages, seed):
     body = json.dumps({"messages": messages, "max_tokens": 1800, "seed": seed, "temperature": 0.7, "top_p": 0.8, "top_k": 20,
                        "chat_template_kwargs": {"enable_thinking": False}}).encode()
     req = urllib.request.Request("http://127.0.0.1:8099/v1/chat/completions", body, {"Content-Type": "application/json"})
-    r = json.load(urllib.request.urlopen(req, timeout=3000))
+    r = json.load(urllib.request.urlopen(req, timeout=20000))
     return r["choices"][0]["message"]["content"], r["choices"][0]["finish_reason"], r["usage"]["completion_tokens"]
 
 def code(text):

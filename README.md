@@ -40,6 +40,14 @@ Of the 11 pyOpenSci packages with an AI instruction file, none says where an exp
 `oracle-split sources tests/` lists tests with a hard-coded result and no comment or docstring. It finds copied numbers, not
 copied formulas.
 
+## Where the rule has nothing to fix (26 Dec 2026)
+
+We repeated the ordinary request on 13 real bugs in 10 packages outside hydrology, all fixed by their maintainers in November and December
+2026. There, sessions without the rule locked in only 10 of 117 cases and caught 107. With the rule it was 2 and 105. Most of these
+functions have a definition that a model knows, so it can see that the code is wrong. The rule made a difference where code and documentation
+disagree and it is not obvious which is right: rule sessions left a failing test in 11 of 18 such cases, ordinary sessions in none. We found that
+second pattern after seeing the scores. See [`findings/real-fixes-2026-12-26/`](findings/real-fixes-2026-12-26/).
+
 ## Earlier results (14 Dec 2026, HydroErr 2.1.0 @ 5a63b43)
 
 - 552 spec-blind oracles: 514 pass, 38 fail. Triage found 7 groups of doc/code disagreements.
