@@ -1,0 +1,39 @@
+{
+ "undocumented behaviour (sktime clips negative values to 0)": {
+  "rule_haiku_1": 1,
+  "rule_opus_1": 1,
+  "rule_opus_2": 1,
+  "rule_opus_3": 1
+ },
+ "code and documentation disagree (xclim, threshold equal to tasmax or tas)": {
+  "rule_haiku_1": 2,
+  "rule_haiku_3": 2,
+  "rule_opus_1": 2,
+  "rule_opus_2": 2,
+  "rule_opus_3": 2,
+  "rule_sonnet_1": 2,
+  "rule_sonnet_2": 1
+ },
+ "documentation error (default weights of the weighted interval score, fixed upstream in the same pull request)": {
+  "rule_haiku_2": 1,
+  "rule_haiku_3": 2,
+  "rule_opus_1": 1,
+  "rule_sonnet_1": 1,
+  "rule_sonnet_2": 1
+ },
+ "mistake in the test": {
+  "rule_haiku_3": 1,
+  "rule_sonnet_2": 1
+ },
+ "undocumented behaviour (sktime does not normalise sample weights)": {
+  "rule_opus_3": 1,
+  "rule_sonnet_1": 1
+ },
+ "documentation and cited paper disagree (scikit-posthocs, p value of a one-sided test from the two-sided distribution)": {
+  "rule_sonnet_1": 1,
+  "rule_sonnet_2": 1
+ },
+ "another bug (riskfolio, rounding when alpha = 1)": {
+  "rule_sonnet_3": 1
+ }
+}

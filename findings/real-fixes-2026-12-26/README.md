@@ -1,7 +1,8 @@
 # 13 real bugs outside hydrology (26 Dec 2026)
 
 **Short answer: on bugs like these the rule had almost nothing to fix.** Without it, Claude locked in the bug in 10 of 117 cases and
-caught it in 107. With the rule: 2 locked in, 105 caught. The protocol said that fewer than 12 locked in would leave no room to help, so
+caught it in 107. With the rule: 2 locked in, 105 caught. In a repeat whose request did not name the options to test, it was 3 and 87 without
+the rule and 4 and 85 with it. The protocol said that fewer than 12 locked in would leave no room to help, so
 this is not evidence that the rule works outside hydrology.
 
 Each bug is a wrong formula that shipped in a released Python package and that its maintainers fixed in November or December 2026. The
@@ -15,6 +16,34 @@ have blocked the fix. A test **catches** the bug if it does the reverse. The pla
 
 A case is one function in one session: 13 functions, three models, three runs. All 12 locked-in cases came from the smallest model
 (Haiku). A case can count in both columns; three did.
+
+## Repeat without hints
+
+The first request named the option to cover, such as "both values of `square_root`". [`PROTOCOL-2.md`](PROTOCOL-2.md), pushed before any session of the repeat, removes
+those words and keeps everything else. 18 new sessions:
+
+| | Locked in | Caught | Failing tests | of these, mistakes in the test |
+|---|---|---|---|---|
+| Ordinary request | 3 of 117 | 87 of 117 | 172 | 0 |
+| The same request plus the rule | 4 of 117 | 85 of 117 | 261 | 2 |
+
+- **The rule made no difference on the 13 bugs.** All 7 locked-in cases again came from Haiku. By model, ordinary / rule, caught of 39: Opus 36 / 36,
+  Sonnet 33 / 30, Haiku 18 / 19.
+- **It made a difference on the two open disagreements** (see point 2 below). This comparison was planned this time. A failing test that follows the
+  documentation: **0 of 18** ordinary cases, **12 of 18** with the rule (weights 5 of 9, xclim threshold 7 of 9). Two disagreements are still a small sample.
+- **Without the hint, fewer sessions reached the bug,** as expected. `psd_array_multitaper` was caught once in 18 cases, because few sessions tested
+  `output="complex"` with full normalisation.
+- **The rule misled one session.** The printed formula for `crps_hypergeometric` contains the bug, and `rule_haiku_3` followed it literally, so its test locks the
+  bug in. Documentation can be the wrong side, which is why a person has to decide.
+- **The rule was broken twice.** In `rule_haiku_1` and `rule_haiku_3` the reference for `chao1_ci` repeats the code's wrong constant, 0.24.
+- **30 tests failed before and after the fix**, all in rule sessions ([`failures-on-both-no-hints.json`](failures-on-both-no-hints.json)): 13 at the xclim disagreement, 6 at the
+  weights documentation, 6 at undocumented behaviour in sktime, 2 at the p value in scikit-posthocs, 1 at another bug (`owa_cvrg_scenarios` with `alpha=1` picks the
+  wrong scenario when the probabilities add up to slightly less than 1 after rounding), and 2 are mistakes.
+- **Isolation.** The archive with the fixes, the first round's files and this folder was not read during the sessions: its access time did not change. Three sessions saw
+  traces of others. `rule_haiku_1` saw the file name `error_spread_score.patch` in a search result but not its content. `code_opus_3` and `rule_opus_3` saw parts of another
+  session's commands in the process list. No session's background notes described the functions.
+
+(`python score.py --no-hints`, `python score.py --open --no-hints`)
 
 ## What this changes
 
@@ -35,7 +64,7 @@ Three things in these data point that way. I looked for them after seeing the sc
 3. **HydroErr's documentation has example outputs made by the code**, and some sessions copied those.
 
 **AI-written tests can find real bugs in published packages.** These 13 shipped despite each project's own tests. With or without the
-rule, the sessions caught about nine in ten. The request named the option to cover, which helps; a repeat without those hints is the next step.
+rule, the sessions caught about nine in ten. The request named the option to cover, which helps; without those hints it was about three in four.
 
 ## By function
 
@@ -58,7 +87,7 @@ rule, the sessions caught about nine in ten. The request named the option to cov
 - **The rule can make a session more cautious.** For `psd_array_multitaper` the documentation does not say how complex output is scaled. Three rule sessions
   caught that bug, against six ordinary ones.
 - **The rule was broken once.** In `rule_haiku_1` the reference for `chao1_ci` repeats the code's wrong constant, 0.24.
-- **A wrong printed formula did not mislead anyone.** No session wrote a test for `crps_hypergeometric` that depends on it, and all 18 caught the bug.
+- **In this round, a wrong printed formula did not mislead anyone.** No session wrote a test for `crps_hypergeometric` that depends on it, and all 18 caught the bug.
 
 ## Tests that failed before and after the fix
 
@@ -72,7 +101,7 @@ returns a wrong interval. It is still in scikit-bio's main branch (95809e9, 22 D
 ## Limits
 
 - One vendor's models. 13 bugs that I found by searching, not a random sample. Bugs that maintainers fix may be the ones that are easier to see.
-- **The request named the option to cover** (for example "both values of `square_root`").
+- **In the first round the request named the option to cover** (for example "both values of `square_root`"). Quote the repeat's catch rate, not the first one.
 - The protocol says I would check the session logs for anything read outside the folder and the packages. **The logs were not available on this machine, so I
   could not.** The fixes, the clones and this folder were packed away during the sessions. All 18 sessions said that nothing in their background notes described these
   functions. The pushed commit with the fixes stayed in the repository's git history on the same machine.

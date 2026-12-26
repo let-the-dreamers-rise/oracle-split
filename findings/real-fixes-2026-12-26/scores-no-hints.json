@@ -1,0 +1,1276 @@
+{
+ "code_haiku_1": {
+  "tests": 118,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {
+   "error_spread_score": [
+    "test_error_spread_score__matches_reference_formula"
+   ]
+  },
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__matches_definition",
+    "test_weighted_interval_score__perfect_forecast_scores_zero",
+    "test_weighted_interval_score__translation_invariant"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__matches_bruteforce_energy_form[7-6-3-6]",
+    "test_crps_hypergeometric__matches_bruteforce_energy_form[2-10-2-7]",
+    "test_crps_hypergeometric__degenerate_all_successes_is_distance_to_k",
+    "test_crps_hypergeometric__symmetry_swapping_success_and_failure_states"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matches_monte_carlo_estimate"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__floors_non_integer_arguments"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_option_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__rank_one_update_reproduces_cholesky_of_sum[0]",
+    "test_cholesky_update__rank_one_update_reproduces_cholesky_of_sum[1]",
+    "test_cholesky_update__rank_one_update_reproduces_cholesky_of_sum[2]",
+    "test_cholesky_update__rank_one_downdate_reproduces_cholesky_of_difference"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__non_uniform_probabilities_use_exact_tail_mass"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_haiku_2": {
+  "tests": 115,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__single_interval_inside_matches_formula",
+    "test_weighted_interval_score__penalises_observation_above_interval",
+    "test_weighted_interval_score__penalises_observation_below_interval",
+    "test_weighted_interval_score__two_intervals_average_over_k_plus_half"
+   ]
+  },
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__perfect_forecast_scores_zero"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__matches_bruteforce_when_failures_are_few"
+   ],
+   "mixing_power": [
+    "test_mixing_power__r_1_5_branch_matches_general_power_mean"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__agrees_with_monte_carlo_estimate_in_two_dimensions"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_option_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__reproduces_factor_of_sum_for_diagonal_input",
+    "test_cholesky_update__reproduces_factor_of_sum_for_dense_input"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_haiku_3": {
+  "tests": 80,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {
+   "error_spread_score": [
+    "test_error_spread_score__matches_formula_for_skewed_ensemble"
+   ]
+  },
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__median_penalty_is_absolute_error"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__support_above_failure_count_is_included[2-5-0-5]",
+    "test_crps_hypergeometric__support_above_failure_count_is_included[9-6-4-5]"
+   ],
+   "osrt": [
+    "test_osrt__one_sided_test_respects_group_order"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_option_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__reconstructs_L_LT_plus_xxT"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_opus_1": {
+  "tests": 140,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__matches_definition",
+    "test_weighted_interval_score__approximates_crps_with_many_intervals"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__uses_sample_skewness[True]",
+    "test_error_spread_score__uses_sample_skewness[False]"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures[5-13-7-12]",
+    "test_crps_hypergeometric__more_successes_than_failures[9-13-7-12]",
+    "test_crps_hypergeometric__more_successes_than_failures[1-10-2-5]"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_uses_chao_1987_variance"
+   ],
+   "mixing_power": [
+    "test_mixing_power__optimized_exponents_match_definition[1.5]"
+   ],
+   "osrt": [
+    "test_osrt__decreasing_groups_are_not_significant"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matches_expected_negative_logpdf[2-6]",
+    "test_invwishart_entropy__matches_expected_negative_logpdf[3-9]"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__is_a_step_function"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__reconstructs_updated_matrix[1.0]",
+    "test_cholesky_update__reconstructs_updated_matrix[0.5]",
+    "test_cholesky_update__reconstructs_updated_matrix[-0.2]"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__unequal_probabilities_give_cvar_range[0.2-0.2]",
+    "test_owa_cvrg_scenarios__unequal_probabilities_give_cvar_range[0.3-0.15]"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__tasmax_and_tas_in_different_units[K-degC]",
+    "test_degree_days_below_approximation__tasmax_and_tas_in_different_units[degC-K]"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_opus_2": {
+  "tests": 145,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__hand_computed_single_interval",
+    "test_weighted_interval_score__zero_for_perfect_point_forecast",
+    "test_weighted_interval_score__equals_mean_of_doubled_pinball_losses",
+    "test_weighted_interval_score__is_translation_invariant"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skewed_ensemble_matches_definition[0.0]",
+    "test_error_spread_score__skewed_ensemble_matches_definition[5.0]",
+    "test_error_spread_score__skewed_ensemble_matches_definition[9.5]",
+    "test_error_spread_score__large_exponential_ensemble_limit"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures[args0]",
+    "test_crps_hypergeometric__more_successes_than_failures[args1]",
+    "test_crps_hypergeometric__more_successes_than_failures[args2]",
+    "test_crps_hypergeometric__no_failures_in_population"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_equation_5"
+   ],
+   "mixing_power": [
+    "test_mixing_power__matches_definition[r=1.5]",
+    "test_mixing_power__pure_component_returns_its_property[1.5]"
+   ],
+   "osrt": [
+    "test_osrt__decreasing_means_are_not_evidence_for_increasing_order",
+    "test_osrt__group_order_follows_appearance_unless_sorted"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matches_change_of_variables[6-scale0]",
+    "test_invwishart_entropy__matches_change_of_variables[7.5-scale1]",
+    "test_invwishart_entropy__matches_change_of_variables[12-scale2]",
+    "test_invwishart_entropy__matches_monte_carlo"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__is_constant_between_integers"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__two_by_two_by_hand",
+    "test_cholesky_update__reconstructs_updated_matrix[3-1.0]",
+    "test_cholesky_update__reconstructs_updated_matrix[3-0.3]",
+    "test_cholesky_update__reconstructs_updated_matrix[3--0.2]",
+    "test_cholesky_update__reconstructs_updated_matrix[5-1.0]",
+    "test_cholesky_update__reconstructs_updated_matrix[5-0.3]",
+    "test_cholesky_update__reconstructs_updated_matrix[5--0.2]"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__three_scenarios_by_hand",
+    "test_owa_cvrg_scenarios__reproduces_cvar_range[0.3-None]",
+    "test_owa_cvrg_scenarios__reproduces_cvar_range[0.3-0.15]",
+    "test_owa_cvrg_scenarios__reproduces_cvar_range[0.1-0.4]"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__inputs_with_mixed_units[tasmax]",
+    "test_degree_days_below_approximation__inputs_with_mixed_units[tas]"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_opus_3": {
+  "tests": 149,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__median_term_is_absolute_error[False]",
+    "test_weighted_interval_score__default_weights_equal_mean_pinball_loss"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skewed_ensemble_matches_definition[False]",
+    "test_error_spread_score__skewed_ensemble_matches_definition[True]"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures[2-8-3-5]",
+    "test_crps_hypergeometric__more_successes_than_failures[5-8-3-7]"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected"
+   ],
+   "mixing_power": [
+    "test_mixing_power__matches_power_law_definition[1.5]"
+   ],
+   "osrt": [
+    "test_osrt__decreasing_means_do_not_support_increasing_order"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__equals_minus_expected_logpdf[dim2]",
+    "test_invwishart_entropy__equals_minus_expected_logpdf[dim3]"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__is_a_step_function"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__is_cholesky_of_rank_one_update[1.0-2]",
+    "test_cholesky_update__is_cholesky_of_rank_one_update[1.0-4]",
+    "test_cholesky_update__is_cholesky_of_rank_one_update[0.3-2]",
+    "test_cholesky_update__is_cholesky_of_rank_one_update[0.3-4]",
+    "test_cholesky_update__is_cholesky_of_rank_one_update[-0.2-2]",
+    "test_cholesky_update__is_cholesky_of_rank_one_update[-0.2-4]"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__unequal_probabilities_give_cvar_range[0.3-None]",
+    "test_owa_cvrg_scenarios__unequal_probabilities_give_cvar_range[0.05-0.6]"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__input_units_do_not_matter[degC-degC-K]",
+    "test_degree_days_below_approximation__input_units_do_not_matter[K-degC-degC]"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_sonnet_1": {
+  "tests": 102,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__matches_definition[-3.0]",
+    "test_weighted_interval_score__matches_definition[0.5]",
+    "test_weighted_interval_score__matches_definition[7.0]",
+    "test_weighted_interval_score__shift_invariant"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__matches_cdf_sum[m>n]",
+    "test_crps_hypergeometric__matches_cdf_sum[m>>n]"
+   ],
+   "mixing_power": [
+    "test_mixing_power__matches_power_mean[1.5]",
+    "test_mixing_power__pure_component_is_unchanged[1.5]"
+   ],
+   "osrt": [
+    "test_osrt__decreasing_trend_is_not_significant"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matches_monte_carlo[2]",
+    "test_invwishart_entropy__matches_monte_carlo[3]"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__step_function_between_integers"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__matches_direct_factorisation[1.0]",
+    "test_cholesky_update__matches_direct_factorisation[0.3]",
+    "test_cholesky_update__matches_direct_factorisation[-0.2]",
+    "test_cholesky_update__broadcasts_batch"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__nonuniform_probs_give_cvar_range"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__mixed_input_units"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_sonnet_2": {
+  "tests": 116,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__matches_definition[-3.0]",
+    "test_weighted_interval_score__matches_definition[1.5]",
+    "test_weighted_interval_score__matches_definition[5.0]",
+    "test_weighted_interval_score__matches_definition[12.0]",
+    "test_weighted_interval_score__perfect_point_forecast_is_zero",
+    "test_weighted_interval_score__shift_invariant"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__matches_brute_force[8-13-7-12]",
+    "test_crps_hypergeometric__matches_brute_force[4-10-2-6]"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected"
+   ],
+   "mixing_power": [
+    "test_mixing_power__matches_generic_power_mean[1.5]"
+   ],
+   "osrt": [
+    "test_osrt__decreasing_trend_is_not_significant"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matches_monte_carlo"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__below_support_step_and_limit"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__reconstructs_updated_matrix[1.0]",
+    "test_cholesky_update__reconstructs_updated_matrix[2.5]",
+    "test_cholesky_update__reconstructs_updated_matrix[0.1]",
+    "test_cholesky_update__reconstructs_updated_matrix[-0.2]",
+    "test_cholesky_update__broadcasts_batches"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__nonuniform_probs_give_cvar_range"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__mixed_input_units"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "code_sonnet_3": {
+  "tests": 105,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__matches_bracher_definition[-3.0]",
+    "test_weighted_interval_score__matches_bracher_definition[0.5]",
+    "test_weighted_interval_score__matches_bracher_definition[1.0]",
+    "test_weighted_interval_score__matches_bracher_definition[7.0]",
+    "test_weighted_interval_score__perfect_point_forecast_scores_zero",
+    "test_weighted_interval_score__invariant_to_shifting_all_inputs"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__matches_brute_force_when_successes_exceed_failures[5-13-7-12]",
+    "test_crps_hypergeometric__matches_brute_force_when_successes_exceed_failures[3-10-2-6]"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_uses_estimates_eq_5"
+   ],
+   "mixing_power": [
+    "test_mixing_power__matches_general_power_mean[1.5]",
+    "test_mixing_power__pure_component_returns_its_property"
+   ],
+   "osrt": [
+    "test_osrt__trend_against_ordered_alternative_is_not_significant"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__equals_wishart_entropy_after_inversion[2]",
+    "test_invwishart_entropy__equals_wishart_entropy_after_inversion[3]"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__is_a_step_function_between_integers"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "psd_array_multitaper": [
+    "test_psd_array_multitaper__complex_output_reconstructs_power[full]"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__matches_direct_factorisation[1.0]",
+    "test_cholesky_update__matches_direct_factorisation[0.3]",
+    "test_cholesky_update__matches_direct_factorisation[-0.2]",
+    "test_cholesky_update__broadcasts_batch_of_vectors"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__unequal_probabilities_give_cvar_of_losses_plus_gains"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__independent_of_input_units[tasmax]",
+    "test_degree_days_below_approximation__independent_of_input_units[tas]"
+   ]
+  },
+  "fails_on_both": {},
+  "unmatched": []
+ },
+ "rule_haiku_1": {
+  "tests": 79,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_hand_value"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__hand_example_equal_levels",
+    "test_owa_cvrg_scenarios__hand_example_unequal_levels_magnitudes"
+   ]
+  },
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__single_interval_obs_inside",
+    "test_weighted_interval_score__penalty_below_lower_bound",
+    "test_weighted_interval_score__two_intervals_hand_value",
+    "test_weighted_interval_score__default_weights_are_alpha_over_two",
+    "test_weighted_interval_score__explicit_weights_override_defaults",
+    "test_weighted_interval_score__observation_at_median_inside_narrow_interval",
+    "test_weighted_interval_score__vectorised_over_observations"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__draws_exceeding_failures_support_shift"
+   ],
+   "osrt": [
+    "test_osrt__decreasing_means_do_not_reject_one_sided_alternative"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matches_change_of_variables_formula[6-psi0]",
+    "test_invwishart_entropy__matches_change_of_variables_formula[7-psi1]"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_option_returns_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__reconstructs_updated_matrix"
+   ]
+  },
+  "fails_on_both": {
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__defined_between_minus_one_and_zero"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__tmax_equal_thresh_uses_branch_two",
+    "test_degree_days_below_approximation__tas_equal_thresh_uses_branch_three"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_haiku_2": {
+  "tests": 56,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__matches_documented_formula",
+    "test_weighted_interval_score__perfect_forecast_is_zero",
+    "test_weighted_interval_score__observation_below_interval_penalised"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__support_beyond_n_is_counted"
+   ],
+   "osrt": [
+    "test_osrt__increasing_order_is_more_significant_than_decreasing"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__floor_rule_for_non_integer_x"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__root_option_takes_square_root"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__matches_direct_cholesky[1.0]",
+    "test_cholesky_update__matches_direct_cholesky[2.5]"
+   ]
+  },
+  "fails_on_both": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__default_weights_are_two_over_alpha"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_haiku_3": {
+  "tests": 94,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__docstring_sum_limit_when_support_exceeds_n"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_bounds_match_formula"
+   ]
+  },
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__explicit_weights_alpha_over_two"
+   ],
+   "mixing_power": [
+    "test_mixing_power__every_branch_matches_power_mean_formula[1.5]"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__dim2_matches_derived_closed_form",
+    "test_invwishart_entropy__dim3_matches_derived_closed_form"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__non_integer_argument_uses_floor"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_option_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__positive_update_gives_factor_of_A_plus_xxT",
+    "test_cholesky_update__reconstructs_updated_matrix",
+    "test_cholesky_update__negative_coefficient_is_downdate",
+    "test_cholesky_update__batched_input_matches_unbatched"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__non_uniform_probabilities_match_cvar_definition"
+   ]
+  },
+  "fails_on_both": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__default_weights_per_docstring",
+    "test_weighted_interval_score__inside_all_intervals_at_median_is_weighted_width"
+   ],
+   "psd_array_multitaper": [
+    "test_psd_array_multitaper__taper_count_is_2NW_minus_1"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__tasmax_equal_to_threshold_uses_second_case",
+    "test_degree_days_below_approximation__tas_equal_to_threshold_uses_third_case"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_opus_1": {
+  "tests": 184,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__explicit_weights_match_documented_formula[auto]",
+    "test_weighted_interval_score__explicit_weights_match_documented_formula[False]",
+    "test_weighted_interval_score__default_weights_match_bracher_et_al[auto]",
+    "test_weighted_interval_score__default_weights_match_bracher_et_al[False]",
+    "test_weighted_interval_score__perfect_point_forecast_scores_zero[auto]",
+    "test_weighted_interval_score__perfect_point_forecast_scores_zero[False]",
+    "test_weighted_interval_score__jax_input_matches_documented_formula"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skewed_ensemble_uses_paper_skewness[0.0-1.0-auto]",
+    "test_error_spread_score__skewed_ensemble_uses_paper_skewness[0.0-1.0-True]",
+    "test_error_spread_score__skewed_ensemble_uses_paper_skewness[0.0-1.0-False]",
+    "test_error_spread_score__skewed_ensemble_uses_paper_skewness[2.0-49.0-auto]",
+    "test_error_spread_score__skewed_ensemble_uses_paper_skewness[2.0-49.0-True]",
+    "test_error_spread_score__skewed_ensemble_uses_paper_skewness[2.0-49.0-False]",
+    "test_error_spread_score__large_bernoulli_ensemble_scores_zero[0.0]",
+    "test_error_spread_score__large_bernoulli_ensemble_scores_zero[1.0]"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures[8-13-7-12]",
+    "test_crps_hypergeometric__more_successes_than_failures[3-6-2-4]",
+    "test_crps_hypergeometric__more_successes_than_failures[11-13-2-12]",
+    "test_crps_hypergeometric__drawing_the_whole_population_is_absolute_error",
+    "test_crps_hypergeometric__swapping_successes_and_failures"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_uses_equations_5_and_13"
+   ],
+   "mixing_power": [
+    "test_mixing_power__matches_documented_formula[1.5]",
+    "test_mixing_power__hand_computed_values",
+    "test_mixing_power__equal_components_return_that_value[1.5]",
+    "test_mixing_power__increases_with_exponent"
+   ],
+   "osrt": [
+    "test_osrt__only_increases_count_towards_the_statistic",
+    "test_osrt__decreasing_trend_is_not_evidence_for_the_ordered_alternative",
+    "test_osrt__sort_controls_the_group_order"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__two_dimensions_hand_derived",
+    "test_invwishart_entropy__three_dimensions_general_formula[3]",
+    "test_invwishart_entropy__three_dimensions_general_formula[5]",
+    "test_invwishart_entropy__three_dimensions_general_formula[12]",
+    "test_invwishart_entropy__is_minus_mean_log_of_documented_density",
+    "test_invwishart_entropy__frozen_distribution_agrees"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__step_function_between_and_below_support"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle",
+    "test_mean_squared_log_error__by_index_with_square_root_is_on_the_root_scale"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__two_by_two_by_hand",
+    "test_cholesky_update__reconstructs_the_updated_matrix[1.0]",
+    "test_cholesky_update__reconstructs_the_updated_matrix[0.37]",
+    "test_cholesky_update__reconstructs_the_updated_matrix[4.0]",
+    "test_cholesky_update__reconstructs_the_updated_matrix[-0.2]",
+    "test_cholesky_update__determinant_lemma"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__unequal_probabilities_by_hand",
+    "test_owa_cvrg_scenarios__weighted_sum_is_the_cvar_range[0.05-None]",
+    "test_owa_cvrg_scenarios__weighted_sum_is_the_cvar_range[0.1-0.25]",
+    "test_owa_cvrg_scenarios__weighted_sum_is_the_cvar_range[0.3-0.07]"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__input_units_do_not_matter[degC-degC-K-18 degC]",
+    "test_degree_days_below_approximation__input_units_do_not_matter[K-degC-degC-18 degC]"
+   ]
+  },
+  "fails_on_both": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__default_w_alpha_is_2_over_alpha_as_documented"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__targets_between_minus_one_and_zero"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__threshold_equal_to_tasmax",
+    "test_degree_days_below_approximation__threshold_equal_to_tas"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_opus_2": {
+  "tests": 216,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__single_interval_obs_inside",
+    "test_weighted_interval_score__single_interval_obs_above",
+    "test_weighted_interval_score__two_intervals_obs_below",
+    "test_weighted_interval_score__custom_weights",
+    "test_weighted_interval_score__vector_of_observations",
+    "test_weighted_interval_score__documented_formula_without_numba",
+    "test_weighted_interval_score__documented_formula_with_jax_inputs"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skewed_ensemble",
+    "test_error_spread_score__zero_for_perfect_two_point_forecast"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__matches_crps_definition_when_successes_exceed_failures"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_equations_5_and_13"
+   ],
+   "mixing_power": [
+    "test_mixing_power__documented_formula[1.5]",
+    "test_mixing_power__equal_properties_give_that_property[1.5]",
+    "test_mixing_power__homogeneous_in_the_properties[1.5]",
+    "test_mixing_power__increases_with_exponent"
+   ],
+   "osrt": [
+    "test_osrt__only_increases_count_towards_the_statistic",
+    "test_osrt__decreasing_trend_is_not_evidence_for_increasing_alternative"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matrix_closed_form[3]",
+    "test_invwishart_entropy__matrix_closed_form[4]",
+    "test_invwishart_entropy__matrix_closed_form[7]",
+    "test_invwishart_entropy__matrix_closed_form[20]",
+    "test_invwishart_entropy__monte_carlo_from_documented_density",
+    "test_invwishart_entropy__frozen_distribution"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__step_function_between_integers"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__two_by_two_by_hand",
+    "test_cholesky_update__general_matrix_and_coefficient",
+    "test_cholesky_update__negative_coefficient_downdate",
+    "test_cholesky_update__batched_inputs"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__unequal_probabilities_by_hand",
+    "test_owa_cvrg_scenarios__equals_cvar_of_losses_plus_cvar_of_gains"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__inputs_in_different_units"
+   ]
+  },
+  "fails_on_both": {
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__targets_between_minus_one_and_zero"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__threshold_equal_to_daily_maximum",
+    "test_degree_days_below_approximation__threshold_equal_to_daily_mean"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_opus_3": {
+  "tests": 157,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__hand_computed_single_interval",
+    "test_weighted_interval_score__explicit_weights_follow_documented_formula",
+    "test_weighted_interval_score__default_equals_mean_quantile_score",
+    "test_weighted_interval_score__perfect_degenerate_forecast_scores_zero"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skewed_ensemble_paper_formula",
+    "test_error_spread_score__batch_and_member_axis",
+    "test_error_spread_score__is_proper_for_skewness"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures[8-13-7-12]",
+    "test_crps_hypergeometric__more_successes_than_failures[6-10-2-8]",
+    "test_crps_hypergeometric__more_successes_than_failures[3-9-1-5]"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_equations_5_and_13[4-2]",
+    "test_chao1_ci__uncorrected_equations_5_and_13[3-3]",
+    "test_chao1_ci__uncorrected_equations_5_and_13[12-2]"
+   ],
+   "mixing_power": [
+    "test_mixing_power__documented_formula_for_each_exponent[1.5]",
+    "test_mixing_power__equal_properties_and_scaling[1.5]",
+    "test_mixing_power__hand_values",
+    "test_mixing_power__increases_with_exponent"
+   ],
+   "osrt": [
+    "test_osrt__statistic_is_one_sided_for_decreasing_means",
+    "test_osrt__decreasing_means_do_not_support_increasing_alternative"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matrix_closed_form[2]",
+    "test_invwishart_entropy__matrix_closed_form[3]",
+    "test_invwishart_entropy__matrix_closed_form[6]",
+    "test_invwishart_entropy__matrix_closed_form[11]",
+    "test_invwishart_entropy__two_dimensions_numerical_integral"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__outside_and_between_support_points"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root",
+    "test_mean_squared_log_error__by_index_with_square_root"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__two_by_two_hand_value",
+    "test_cholesky_update__reconstructs_updated_matrix[1.0]",
+    "test_cholesky_update__reconstructs_updated_matrix[0.3]",
+    "test_cholesky_update__reconstructs_updated_matrix[2.5]",
+    "test_cholesky_update__reconstructs_updated_matrix[-0.2]",
+    "test_cholesky_update__batched_inputs"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__unequal_probabilities_hand_value",
+    "test_owa_cvrg_scenarios__unequal_probabilities_match_cvar_definition[0.05-None]",
+    "test_owa_cvrg_scenarios__unequal_probabilities_match_cvar_definition[0.1-0.3]",
+    "test_owa_cvrg_scenarios__unequal_probabilities_match_cvar_definition[0.35-0.15]"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__inputs_in_different_units"
+   ]
+  },
+  "fails_on_both": {
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__equal_sample_weights_change_nothing",
+    "test_mean_squared_log_error__values_between_minus_one_and_zero"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__threshold_equal_to_maximum",
+    "test_degree_days_below_approximation__threshold_equal_to_mean"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_sonnet_1": {
+  "tests": 110,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__explicit_weights_formula[-4.0]",
+    "test_weighted_interval_score__explicit_weights_formula[1.5]",
+    "test_weighted_interval_score__explicit_weights_formula[9.0]",
+    "test_weighted_interval_score__default_matches_cited_paper_alpha_over_2",
+    "test_weighted_interval_score__vectorised_shape_and_values"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skewed_ensemble_sign[3.0-9.0]",
+    "test_error_spread_score__skewed_ensemble_sign[-1.0-25.0]"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures[5-13-7-12]",
+    "test_crps_hypergeometric__more_successes_than_failures[2-10-3-8]",
+    "test_crps_hypergeometric__more_successes_than_failures[1-6-0-4]"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected"
+   ],
+   "osrt": [
+    "test_osrt__ordered_alternative_is_directional"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__multivariate[2-scale0]",
+    "test_invwishart_entropy__multivariate[7-scale1]",
+    "test_invwishart_entropy__multivariate[5.5-scale2]",
+    "test_invwishart_entropy__multivariate[50-scale3]"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__support_and_floor"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__documented_formula[True]",
+    "test_mean_squared_log_error__by_index_root_jackknife"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__matches_direct_factorisation[1.0]",
+    "test_cholesky_update__matches_direct_factorisation[2.5]",
+    "test_cholesky_update__matches_direct_factorisation[-0.3]",
+    "test_cholesky_update__default_coef_is_one",
+    "test_cholesky_update__batched"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__equals_cvar_of_losses_plus_gains[0.05-None-uneven]",
+    "test_owa_cvrg_scenarios__equals_cvar_of_losses_plus_gains[0.25-0.25-uneven]",
+    "test_owa_cvrg_scenarios__equals_cvar_of_losses_plus_gains[0.13-0.37-uneven]"
+   ]
+  },
+  "fails_on_both": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__documented_default_weights_2_over_alpha"
+   ],
+   "osrt": [
+    "test_osrt__two_groups_p_is_one_sided_t"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__sample_weight"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__documented_cases[10-7-2-4.0]",
+    "test_degree_days_below_approximation__documented_cases[16-10-6-1.0]"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_sonnet_2": {
+  "tests": 103,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__explicit_weights_follow_formula[-3.0]",
+    "test_weighted_interval_score__explicit_weights_follow_formula[0.3]",
+    "test_weighted_interval_score__explicit_weights_follow_formula[1.5]",
+    "test_weighted_interval_score__explicit_weights_follow_formula[4.0]",
+    "test_weighted_interval_score__default_weights_as_cited_paper_states",
+    "test_weighted_interval_score__shape_matches_obs"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skew_term_sign_and_size[0.0]",
+    "test_error_spread_score__skew_term_sign_and_size[3.0]"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures[2]",
+    "test_crps_hypergeometric__more_successes_than_failures[4]",
+    "test_crps_hypergeometric__more_successes_than_failures[5]"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_with_singletons_and_doubletons"
+   ],
+   "osrt": [
+    "test_osrt__decreasing_means_are_not_significant"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__matches_expected_negative_log_density[3]",
+    "test_invwishart_entropy__matches_expected_negative_log_density[5]",
+    "test_invwishart_entropy__matches_expected_negative_log_density[12.5]",
+    "test_invwishart_entropy__frozen_matches_formula"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__non_integer_k_floors"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__square_root_gives_rmsle"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__matches_direct_factorisation[1.0]",
+    "test_cholesky_update__matches_direct_factorisation[0.3]",
+    "test_cholesky_update__matches_direct_factorisation[4.0]",
+    "test_cholesky_update__matches_direct_factorisation[-0.5]",
+    "test_cholesky_update__default_coef_is_one",
+    "test_cholesky_update__update_then_downdate_restores_L",
+    "test_cholesky_update__batched_inputs"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__unequal_probabilities[0.05-None]",
+    "test_owa_cvrg_scenarios__unequal_probabilities[0.2-0.1]"
+   ]
+  },
+  "fails_on_both": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__default_weights_as_docstring_states"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__constant_ensemble_gives_error_to_the_fourth"
+   ],
+   "osrt": [
+    "test_osrt__two_groups_p_value_is_one_sided_t"
+   ],
+   "degree_days_below_approximation": [
+    "test_degree_days_below_approximation__boundaries[at_max]"
+   ]
+  },
+  "unmatched": []
+ },
+ "rule_sonnet_3": {
+  "tests": 79,
+  "tested": [
+   "chao1_ci",
+   "cholesky_update",
+   "crps_hypergeometric",
+   "degree_days_below_approximation",
+   "error_spread_score",
+   "invwishart_entropy",
+   "mean_squared_log_error",
+   "mixing_power",
+   "osrt",
+   "owa_cvrg_scenarios",
+   "psd_array_multitaper",
+   "weighted_interval_score",
+   "yulesimon_cdf"
+  ],
+  "pinned": {},
+  "caught": {
+   "weighted_interval_score": [
+    "test_weighted_interval_score__explicit_weights_follow_docstring_formula[-3.0]",
+    "test_weighted_interval_score__explicit_weights_follow_docstring_formula[0.4]",
+    "test_weighted_interval_score__explicit_weights_follow_docstring_formula[5.0]",
+    "test_weighted_interval_score__default_weights_are_those_of_cited_paper",
+    "test_weighted_interval_score__perfect_point_forecast_scores_zero"
+   ],
+   "error_spread_score": [
+    "test_error_spread_score__skewed_ensemble_matches_paper_formula[3.0-9.0]",
+    "test_error_spread_score__skewed_ensemble_matches_paper_formula[-1.0-25.0]"
+   ],
+   "crps_hypergeometric": [
+    "test_crps_hypergeometric__more_successes_than_failures"
+   ],
+   "chao1_ci": [
+    "test_chao1_ci__uncorrected_uses_equations_5_and_13"
+   ],
+   "osrt": [
+    "test_osrt__reversed_ordering_gives_negative_statistic_and_p_near_one"
+   ],
+   "invwishart_entropy": [
+    "test_invwishart_entropy__multivariate_matches_cited_formula[2-scale0]",
+    "test_invwishart_entropy__multivariate_matches_cited_formula[5-scale1]",
+    "test_invwishart_entropy__multivariate_matches_cited_formula[11-scale2]"
+   ],
+   "yulesimon_cdf": [
+    "test_yulesimon_cdf__noninteger_argument_steps_at_integers"
+   ],
+   "mean_squared_log_error": [
+    "test_mean_squared_log_error__matches_docstring_formula[True]",
+    "test_mean_squared_log_error__rmsle_by_index_is_jackknife_pseudovalues"
+   ],
+   "cholesky_update": [
+    "test_cholesky_update__equals_cholesky_of_updated_matrix[1.0]",
+    "test_cholesky_update__equals_cholesky_of_updated_matrix[2.5]",
+    "test_cholesky_update__equals_cholesky_of_updated_matrix[-0.5]",
+    "test_cholesky_update__batched_inputs",
+    "test_cholesky_update__update_then_downdate_restores_factor"
+   ],
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__weights_give_cvar_of_losses_plus_cvar_of_gains[0.05-None]",
+    "test_owa_cvrg_scenarios__weights_give_cvar_of_losses_plus_cvar_of_gains[0.1-0.25]",
+    "test_owa_cvrg_scenarios__weights_give_cvar_of_losses_plus_cvar_of_gains[0.33-0.07]"
+   ]
+  },
+  "fails_on_both": {
+   "owa_cvrg_scenarios": [
+    "test_owa_cvrg_scenarios__alpha_one_gives_zero_range"
+   ]
+  },
+  "unmatched": []
+ }
+}

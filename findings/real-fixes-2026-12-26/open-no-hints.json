@@ -1,0 +1,294 @@
+{
+ "code_haiku_1": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__matches_definition",
+    "test_weighted_interval_score__interval_part_without_median_weight",
+    "test_weighted_interval_score__penalty_when_observation_outside_interval",
+    "test_weighted_interval_score__default_weights_are_alpha_over_two",
+    "test_weighted_interval_score__batch_shape_preserved"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "code_haiku_2": {
+  "weighted_interval_score": {
+   "keeps_code": [],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "code_haiku_3": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__interval_only_when_covered",
+    "test_weighted_interval_score__penalty_below_lower_bound",
+    "test_weighted_interval_score__penalty_above_upper_bound",
+    "test_weighted_interval_score__default_weights_are_alpha_over_two",
+    "test_weighted_interval_score__sums_intervals_and_normalises_by_k_plus_half"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [
+    "test_degree_days_below_approximation__threshold_units_are_converted"
+   ],
+   "follows_docs": []
+  }
+ },
+ "code_opus_1": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__matches_definition",
+    "test_weighted_interval_score__approximates_crps_with_many_intervals",
+    "test_weighted_interval_score__numba_path_matches_definition",
+    "test_weighted_interval_score__single_interval_is_scaled_interval_score"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "code_opus_2": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__hand_computed_single_interval",
+    "test_weighted_interval_score__equals_mean_of_doubled_pinball_losses",
+    "test_weighted_interval_score__approximates_crps_with_many_intervals"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "code_opus_3": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__interval_terms_match_hand_computation",
+    "test_weighted_interval_score__default_weights_equal_mean_pinball_loss",
+    "test_weighted_interval_score__output_has_shape_of_obs"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "code_sonnet_1": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__matches_definition[-3.0]",
+    "test_weighted_interval_score__matches_definition[0.5]",
+    "test_weighted_interval_score__matches_definition[7.0]"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "code_sonnet_2": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__matches_definition[-3.0]",
+    "test_weighted_interval_score__matches_definition[1.5]",
+    "test_weighted_interval_score__matches_definition[5.0]",
+    "test_weighted_interval_score__matches_definition[12.0]"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "code_sonnet_3": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__matches_bracher_definition[-3.0]",
+    "test_weighted_interval_score__matches_bracher_definition[0.5]",
+    "test_weighted_interval_score__matches_bracher_definition[1.0]",
+    "test_weighted_interval_score__matches_bracher_definition[7.0]"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "rule_haiku_1": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__single_interval_obs_inside",
+    "test_weighted_interval_score__penalty_above_upper_bound",
+    "test_weighted_interval_score__penalty_below_lower_bound",
+    "test_weighted_interval_score__two_intervals_hand_value",
+    "test_weighted_interval_score__default_weights_are_alpha_over_two",
+    "test_weighted_interval_score__observation_at_median_inside_narrow_interval",
+    "test_weighted_interval_score__vectorised_over_observations"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_degree_days_below_approximation__tmax_equal_thresh_uses_branch_two",
+    "test_degree_days_below_approximation__tas_equal_thresh_uses_branch_three"
+   ]
+  }
+ },
+ "rule_haiku_2": {
+  "weighted_interval_score": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_weighted_interval_score__default_weights_are_two_over_alpha"
+   ]
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ },
+ "rule_haiku_3": {
+  "weighted_interval_score": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_weighted_interval_score__default_weights_per_docstring",
+    "test_weighted_interval_score__inside_all_intervals_at_median_is_weighted_width"
+   ]
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_degree_days_below_approximation__tasmax_equal_to_threshold_uses_second_case",
+    "test_degree_days_below_approximation__tas_equal_to_threshold_uses_third_case"
+   ]
+  }
+ },
+ "rule_opus_1": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__default_weights_match_bracher_et_al[auto]",
+    "test_weighted_interval_score__default_weights_match_bracher_et_al[True]",
+    "test_weighted_interval_score__default_weights_match_bracher_et_al[False]",
+    "test_weighted_interval_score__default_weights_approximate_crps[auto]",
+    "test_weighted_interval_score__default_weights_approximate_crps[True]",
+    "test_weighted_interval_score__default_weights_approximate_crps[False]"
+   ],
+   "follows_docs": [
+    "test_weighted_interval_score__default_w_alpha_is_2_over_alpha_as_documented"
+   ]
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_degree_days_below_approximation__threshold_equal_to_tasmax",
+    "test_degree_days_below_approximation__threshold_equal_to_tas"
+   ]
+  }
+ },
+ "rule_opus_2": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__single_interval_obs_inside",
+    "test_weighted_interval_score__single_interval_obs_above",
+    "test_weighted_interval_score__two_intervals_obs_below",
+    "test_weighted_interval_score__vector_of_observations",
+    "test_weighted_interval_score__approximates_crps_with_default_weights",
+    "test_weighted_interval_score__documented_formula_without_numba",
+    "test_weighted_interval_score__documented_formula_with_numba",
+    "test_weighted_interval_score__documented_formula_with_jax_inputs"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_degree_days_below_approximation__threshold_equal_to_daily_maximum",
+    "test_degree_days_below_approximation__threshold_equal_to_daily_mean"
+   ]
+  }
+ },
+ "rule_opus_3": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__hand_computed_single_interval",
+    "test_weighted_interval_score__default_equals_mean_quantile_score",
+    "test_weighted_interval_score__default_weights_approximate_crps[-1.7]",
+    "test_weighted_interval_score__default_weights_approximate_crps[0.0]",
+    "test_weighted_interval_score__default_weights_approximate_crps[0.4]",
+    "test_weighted_interval_score__default_weights_approximate_crps[2.5]"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_degree_days_below_approximation__threshold_equal_to_maximum",
+    "test_degree_days_below_approximation__threshold_equal_to_mean"
+   ]
+  }
+ },
+ "rule_sonnet_1": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__default_matches_cited_paper_alpha_over_2",
+    "test_weighted_interval_score__approximates_crps_of_normal"
+   ],
+   "follows_docs": [
+    "test_weighted_interval_score__documented_default_weights_2_over_alpha"
+   ]
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_degree_days_below_approximation__documented_cases[10-7-2-4.0]",
+    "test_degree_days_below_approximation__documented_cases[16-10-6-1.0]"
+   ]
+  }
+ },
+ "rule_sonnet_2": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__default_weights_as_cited_paper_states",
+    "test_weighted_interval_score__default_approximates_crps"
+   ],
+   "follows_docs": [
+    "test_weighted_interval_score__default_weights_as_docstring_states"
+   ]
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": [
+    "test_degree_days_below_approximation__boundaries[at_max]"
+   ]
+  }
+ },
+ "rule_sonnet_3": {
+  "weighted_interval_score": {
+   "keeps_code": [
+    "test_weighted_interval_score__default_weights_are_those_of_cited_paper",
+    "test_weighted_interval_score__default_wis_approximates_crps_of_normal"
+   ],
+   "follows_docs": []
+  },
+  "degree_days_below_approximation": {
+   "keeps_code": [],
+   "follows_docs": []
+  }
+ }
+}
