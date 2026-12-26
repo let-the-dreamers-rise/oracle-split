@@ -1,0 +1,7 @@
+{
+ "seed": 1001,
+ "first_finish": "stop",
+ "first_tokens": 527,
+ "first_all_passed": true,
+ "first_output": ".....                                                                    [100%]\n5 passed in 1.21s\n"
+}
