@@ -1,0 +1,30 @@
+diff --git a/scoringrules/core/error_spread/_gufunc.py b/scoringrules/core/error_spread/_gufunc.py
+index 54cbdc2..8123246 100644
+--- a/scoringrules/core/error_spread/_gufunc.py
++++ b/scoringrules/core/error_spread/_gufunc.py
+@@ -25,7 +25,7 @@ def _error_spread_score_gufunc(obs: np.ndarray, fct: np.ndarray, out: np.ndarray
+ 
+     for i in range(M):
+         g += ((fct[i] - m) / s) ** 3
+-    g /= (M - 1) * (M - 2)
++    g *= M / ((M - 1) * (M - 2))
+ 
+     for i in range(M):
+         e += fct[i] - obs
+diff --git a/scoringrules/core/error_spread/_score.py b/scoringrules/core/error_spread/_score.py
+index ae6e33b..eb84835 100644
+--- a/scoringrules/core/error_spread/_score.py
++++ b/scoringrules/core/error_spread/_score.py
+@@ -9,8 +9,10 @@ def error_spread_score(obs: "Array", fct: "Array", *, xp) -> "Array":
+     M: int = fct.shape[-1]
+     m = xp.mean(fct, axis=-1)
+     s = xp.sqrt(xp.sum((fct - m[..., None]) ** 2, axis=-1) / (M - 1))
+-    g = xp.sum(((fct - m[..., None]) / s[..., None]) ** 3, axis=-1) / (
+-        (M - 1) * (M - 2)
++    g = (
++        M
++        * xp.sum(((fct - m[..., None]) / s[..., None]) ** 3, axis=-1)
++        / ((M - 1) * (M - 2))
+     )
+     e = m - obs
+     return (s**2 - e**2 - e * s * g) ** 2

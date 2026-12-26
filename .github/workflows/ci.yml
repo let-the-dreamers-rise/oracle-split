@@ -17,3 +17,17 @@ jobs:
       - run: python findings/pilot-spotpy-2026-12-24/score.py --check
       - run: python findings/three-way-2026-12-25/score.py --check
       - run: python findings/agents-file-2026-12-25/score.py --check
+  real-fixes:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    defaults: {run: {working-directory: findings/real-fixes-2026-12-26}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: "3.13"}
+      - run: pip install -r requirements.txt
+      - run: python fixes.py
+      - name: every bug shows in the release
+        run: FIX=0 python -m pytest -q --tb=no -p fixes test_bugs.py | tee /tmp/release.txt; grep -q "^13 failed" /tmp/release.txt
+      - name: and is gone with the maintainers' fix
+        run: FIX=1 python -m pytest -q -p fixes test_bugs.py
